@@ -1,0 +1,461 @@
+﻿year,hazard,measure,hectares,source_file,table,pdf_page
+2015,TOTAL,lost,25311,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2016,TOTAL,lost,95957,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2017,TOTAL,lost,55411,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2018,TOTAL,lost,25862,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2019,TOTAL,lost,33015,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2020,TOTAL,lost,63274,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2021,TOTAL,lost,99664,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2022,TOTAL,lost,74537,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2023,TOTAL,lost,224249,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2024,TOTAL,lost,97898,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2015,ACTIVIDAD VOLCÁNICA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2016,ACTIVIDAD VOLCÁNICA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2017,ACTIVIDAD VOLCÁNICA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2018,ACTIVIDAD VOLCÁNICA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2019,ACTIVIDAD VOLCÁNICA,lost,69,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2020,ACTIVIDAD VOLCÁNICA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2021,ACTIVIDAD VOLCÁNICA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2022,ACTIVIDAD VOLCÁNICA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2023,ACTIVIDAD VOLCÁNICA,lost,90,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2024,ACTIVIDAD VOLCÁNICA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2015,ALUD,lost,602,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2016,ALUD,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2017,ALUD,lost,20,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2018,ALUD,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2019,ALUD,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2020,ALUD,lost,86,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2021,ALUD,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2022,ALUD,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2023,ALUD,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2024,ALUD,lost,4,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2015,BAJAS TEMPERATURAS,lost,6190,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2016,BAJAS TEMPERATURAS,lost,47330,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2017,BAJAS TEMPERATURAS,lost,4321,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2018,BAJAS TEMPERATURAS,lost,7369,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2019,BAJAS TEMPERATURAS,lost,5708,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2020,BAJAS TEMPERATURAS,lost,26080,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2021,BAJAS TEMPERATURAS,lost,73996,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2022,BAJAS TEMPERATURAS,lost,22653,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2023,BAJAS TEMPERATURAS,lost,62391,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2024,BAJAS TEMPERATURAS,lost,11367,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2015,DERRUMBE DE CERRO,lost,1,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2016,DERRUMBE DE CERRO,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2017,DERRUMBE DE CERRO,lost,41,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2018,DERRUMBE DE CERRO,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2019,DERRUMBE DE CERRO,lost,40,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2020,DERRUMBE DE CERRO,lost,3,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2021,DERRUMBE DE CERRO,lost,1863,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2022,DERRUMBE DE CERRO,lost,613,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2023,DERRUMBE DE CERRO,lost,45,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2024,DERRUMBE DE CERRO,lost,7,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2015,DESLIZAMIENTO,lost,400,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2016,DESLIZAMIENTO,lost,35,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2017,DESLIZAMIENTO,lost,254,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2018,DESLIZAMIENTO,lost,265,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2019,DESLIZAMIENTO,lost,196,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2020,DESLIZAMIENTO,lost,210,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2021,DESLIZAMIENTO,lost,715,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2022,DESLIZAMIENTO,lost,738,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2023,DESLIZAMIENTO,lost,899,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2024,DESLIZAMIENTO,lost,150,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2015,EPIDEMIAS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2016,EPIDEMIAS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2017,EPIDEMIAS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2018,EPIDEMIAS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2019,EPIDEMIAS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2020,EPIDEMIAS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2021,EPIDEMIAS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2022,EPIDEMIAS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2023,EPIDEMIAS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2024,EPIDEMIAS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2015,EROSIÓN,lost,120,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2016,EROSIÓN,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2017,EROSIÓN,lost,81,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2018,EROSIÓN,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2019,EROSIÓN,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2020,EROSIÓN,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2021,EROSIÓN,lost,28,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2022,EROSIÓN,lost,7,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2023,EROSIÓN,lost,747,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2024,EROSIÓN,lost,14,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2015,HUAYCO,lost,106,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2016,HUAYCO,lost,73,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2017,HUAYCO,lost,3370,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2018,HUAYCO,lost,13,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2019,HUAYCO,lost,800,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2020,HUAYCO,lost,579,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2021,HUAYCO,lost,1752,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2022,HUAYCO,lost,1007,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2023,HUAYCO,lost,3017,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2024,HUAYCO,lost,390,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2015,INUNDACIÓN,lost,16358,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2016,INUNDACIÓN,lost,3210,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2017,INUNDACIÓN,lost,8782,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2018,INUNDACIÓN,lost,267,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2019,INUNDACIÓN,lost,16292,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2020,INUNDACIÓN,lost,1601,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2021,INUNDACIÓN,lost,11177,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2022,INUNDACIÓN,lost,4886,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2023,INUNDACIÓN,lost,13920,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2024,INUNDACIÓN,lost,6327,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2015,LLUVIA INTENSA,lost,1217,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2016,LLUVIA INTENSA,lost,645,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2017,LLUVIA INTENSA,lost,38365,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2018,LLUVIA INTENSA,lost,457,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2019,LLUVIA INTENSA,lost,7266,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2020,LLUVIA INTENSA,lost,4811,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2021,LLUVIA INTENSA,lost,5776,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2022,LLUVIA INTENSA,lost,4270,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2023,LLUVIA INTENSA,lost,51738,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2024,LLUVIA INTENSA,lost,15395,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2015,MAREJADA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2016,MAREJADA,lost,152,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2017,MAREJADA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2018,MAREJADA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2019,MAREJADA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2020,MAREJADA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2021,MAREJADA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2022,MAREJADA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2023,MAREJADA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2024,MAREJADA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2015,PLAGAS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2016,PLAGAS,lost,506,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2017,PLAGAS,lost,25,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2018,PLAGAS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2019,PLAGAS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2020,PLAGAS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2021,PLAGAS,lost,43,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2022,PLAGAS,lost,3,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2023,PLAGAS,lost,840,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2024,PLAGAS,lost,8163,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2015,SEQUÍA,lost,95,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2016,SEQUÍA,lost,37641,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2017,SEQUÍA,lost,5,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2018,SEQUÍA,lost,15513,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2019,SEQUÍA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2020,SEQUÍA,lost,16566,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2021,SEQUÍA,lost,6,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2022,SEQUÍA,lost,21210,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2023,SEQUÍA,lost,83248,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2024,SEQUÍA,lost,29575,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2015,SISMO,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2016,SISMO,lost,2,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2017,SISMO,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2018,SISMO,lost,2,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2019,SISMO,lost,79,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2020,SISMO,lost,2,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2021,SISMO,lost,401,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2022,SISMO,lost,14,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2023,SISMO,lost,2,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2024,SISMO,lost,2,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2015,TORMENTA ELÉCTRICA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2016,TORMENTA ELÉCTRICA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2017,TORMENTA ELÉCTRICA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2018,TORMENTA ELÉCTRICA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2019,TORMENTA ELÉCTRICA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2020,TORMENTA ELÉCTRICA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2021,TORMENTA ELÉCTRICA,lost,3,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2022,TORMENTA ELÉCTRICA,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2023,TORMENTA ELÉCTRICA,lost,1,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2024,TORMENTA ELÉCTRICA,lost,3,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2015,VIENTOS FUERTES,lost,86,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2016,VIENTOS FUERTES,lost,3366,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2017,VIENTOS FUERTES,lost,33,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2018,VIENTOS FUERTES,lost,31,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2019,VIENTOS FUERTES,lost,929,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2020,VIENTOS FUERTES,lost,3846,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2021,VIENTOS FUERTES,lost,1279,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2022,VIENTOS FUERTES,lost,862,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2023,VIENTOS FUERTES,lost,2370,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2024,VIENTOS FUERTES,lost,5068,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2015,CONTAMINACIÓN,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2016,CONTAMINACIÓN,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2017,CONTAMINACIÓN,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2018,CONTAMINACIÓN,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2019,CONTAMINACIÓN,lost,91,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2020,CONTAMINACIÓN,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2021,CONTAMINACIÓN,lost,3,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2022,CONTAMINACIÓN,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2023,CONTAMINACIÓN,lost,256,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2024,CONTAMINACIÓN,lost,184,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2015,DERRAME DE SUSTANCIAS PELIGROSAS,lost,17,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2016,DERRAME DE SUSTANCIAS PELIGROSAS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2017,DERRAME DE SUSTANCIAS PELIGROSAS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2018,DERRAME DE SUSTANCIAS PELIGROSAS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2019,DERRAME DE SUSTANCIAS PELIGROSAS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2020,DERRAME DE SUSTANCIAS PELIGROSAS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2021,DERRAME DE SUSTANCIAS PELIGROSAS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2022,DERRAME DE SUSTANCIAS PELIGROSAS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2023,DERRAME DE SUSTANCIAS PELIGROSAS,lost,1,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2024,DERRAME DE SUSTANCIAS PELIGROSAS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2015,EXPLOSIÓN,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2016,EXPLOSIÓN,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2017,EXPLOSIÓN,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2018,EXPLOSIÓN,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2019,EXPLOSIÓN,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2020,EXPLOSIÓN,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2021,EXPLOSIÓN,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2022,EXPLOSIÓN,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2023,EXPLOSIÓN,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2024,EXPLOSIÓN,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2015,INCENDIO FORESTAL,lost,73,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2016,INCENDIO FORESTAL,lost,2995,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2017,INCENDIO FORESTAL,lost,114,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2018,INCENDIO FORESTAL,lost,1945,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2019,INCENDIO FORESTAL,lost,1529,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2020,INCENDIO FORESTAL,lost,9331,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2021,INCENDIO FORESTAL,lost,2563,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2022,INCENDIO FORESTAL,lost,18248,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2023,INCENDIO FORESTAL,lost,4554,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2024,INCENDIO FORESTAL,lost,21209,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2015,INCENDIO URB. E INDUST.,lost,46,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2016,INCENDIO URB. E INDUST.,lost,2,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2017,INCENDIO URB. E INDUST.,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2018,INCENDIO URB. E INDUST.,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2019,INCENDIO URB. E INDUST.,lost,16,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2020,INCENDIO URB. E INDUST.,lost,159,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2021,INCENDIO URB. E INDUST.,lost,59,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2022,INCENDIO URB. E INDUST.,lost,26,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2023,INCENDIO URB. E INDUST.,lost,130,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2024,INCENDIO URB. E INDUST.,lost,40,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2015,OTROS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2016,OTROS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2017,OTROS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2018,OTROS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2019,OTROS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2020,OTROS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2021,OTROS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2022,OTROS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2023,OTROS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2024,OTROS,lost,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.1,51
+2015,TOTAL,affected,191106,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2016,TOTAL,affected,384093,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2017,TOTAL,affected,136532,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2018,TOTAL,affected,95034,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2019,TOTAL,affected,47062,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2020,TOTAL,affected,164151,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2021,TOTAL,affected,155486,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2022,TOTAL,affected,124219,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2023,TOTAL,affected,412071,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2024,TOTAL,affected,194463,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2015,ACTIVIDAD VOLCÁNICA,affected,715,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2016,ACTIVIDAD VOLCÁNICA,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2017,ACTIVIDAD VOLCÁNICA,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2018,ACTIVIDAD VOLCÁNICA,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2019,ACTIVIDAD VOLCÁNICA,affected,2262,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2020,ACTIVIDAD VOLCÁNICA,affected,191,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2021,ACTIVIDAD VOLCÁNICA,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2022,ACTIVIDAD VOLCÁNICA,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2023,ACTIVIDAD VOLCÁNICA,affected,2032,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2024,ACTIVIDAD VOLCÁNICA,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2015,ALUD,affected,60,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2016,ALUD,affected,10,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2017,ALUD,affected,20,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2018,ALUD,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2019,ALUD,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2020,ALUD,affected,87,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2021,ALUD,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2022,ALUD,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2023,ALUD,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2024,ALUD,affected,8,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2015,BAJAS TEMPERATURAS,affected,153746,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2016,BAJAS TEMPERATURAS,affected,96842,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2017,BAJAS TEMPERATURAS,affected,24524,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2018,BAJAS TEMPERATURAS,affected,35769,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2019,BAJAS TEMPERATURAS,affected,11066,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2020,BAJAS TEMPERATURAS,affected,89555,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2021,BAJAS TEMPERATURAS,affected,109507,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2022,BAJAS TEMPERATURAS,affected,52217,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2023,BAJAS TEMPERATURAS,affected,96475,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2024,BAJAS TEMPERATURAS,affected,32151,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2015,DERRUMBE DE CERRO,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2016,DERRUMBE DE CERRO,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2017,DERRUMBE DE CERRO,affected,62,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2018,DERRUMBE DE CERRO,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2019,DERRUMBE DE CERRO,affected,149,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2020,DERRUMBE DE CERRO,affected,46,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2021,DERRUMBE DE CERRO,affected,142,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2022,DERRUMBE DE CERRO,affected,70,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2023,DERRUMBE DE CERRO,affected,132,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2024,DERRUMBE DE CERRO,affected,36,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2015,DESLIZAMIENTO,affected,775,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2016,DESLIZAMIENTO,affected,23,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2017,DESLIZAMIENTO,affected,1803,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2018,DESLIZAMIENTO,affected,185,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2019,DESLIZAMIENTO,affected,680,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2020,DESLIZAMIENTO,affected,232,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2021,DESLIZAMIENTO,affected,1310,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2022,DESLIZAMIENTO,affected,1049,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2023,DESLIZAMIENTO,affected,2160,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2024,DESLIZAMIENTO,affected,305,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2015,EPIDEMIAS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2016,EPIDEMIAS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2017,EPIDEMIAS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2018,EPIDEMIAS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2019,EPIDEMIAS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2020,EPIDEMIAS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2021,EPIDEMIAS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2022,EPIDEMIAS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2023,EPIDEMIAS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2024,EPIDEMIAS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2015,EROSIÓN,affected,233,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2016,EROSIÓN,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2017,EROSIÓN,affected,172,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2018,EROSIÓN,affected,4,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2019,EROSIÓN,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2020,EROSIÓN,affected,24,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2021,EROSIÓN,affected,20,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2022,EROSIÓN,affected,827,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2023,EROSIÓN,affected,816,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2024,EROSIÓN,affected,81,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2015,HUAYCO,affected,474,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2016,HUAYCO,affected,177,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2017,HUAYCO,affected,11715,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2018,HUAYCO,affected,1205,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2019,HUAYCO,affected,2055,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2020,HUAYCO,affected,1582,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2021,HUAYCO,affected,1199,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2022,HUAYCO,affected,975,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2023,HUAYCO,affected,5952,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2024,HUAYCO,affected,1064,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2015,INUNDACIÓN,affected,12603,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2016,INUNDACIÓN,affected,18835,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2017,INUNDACIÓN,affected,8840,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2018,INUNDACIÓN,affected,3493,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2019,INUNDACIÓN,affected,12007,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2020,INUNDACIÓN,affected,8992,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2021,INUNDACIÓN,affected,15192,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2022,INUNDACIÓN,affected,5638,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2023,INUNDACIÓN,affected,13478,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2024,INUNDACIÓN,affected,8319,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2015,LLUVIA INTENSA,affected,10167,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2016,LLUVIA INTENSA,affected,2966,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2017,LLUVIA INTENSA,affected,86336,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2018,LLUVIA INTENSA,affected,2387,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2019,LLUVIA INTENSA,affected,15771,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2020,LLUVIA INTENSA,affected,8959,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2021,LLUVIA INTENSA,affected,19968,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2022,LLUVIA INTENSA,affected,7448,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2023,LLUVIA INTENSA,affected,67511,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2024,LLUVIA INTENSA,affected,44340,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2015,MAREJADA,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2016,MAREJADA,affected,3767,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2017,MAREJADA,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2018,MAREJADA,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2019,MAREJADA,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2020,MAREJADA,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2021,MAREJADA,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2022,MAREJADA,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2023,MAREJADA,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2024,MAREJADA,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2015,PLAGAS,affected,6190,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2016,PLAGAS,affected,811,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2017,PLAGAS,affected,60,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2018,PLAGAS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2019,PLAGAS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2020,PLAGAS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2021,PLAGAS,affected,63,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2022,PLAGAS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2023,PLAGAS,affected,1188,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2024,PLAGAS,affected,21841,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2015,SEQUÍA,affected,5570,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2016,SEQUÍA,affected,255307,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2017,SEQUÍA,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2018,SEQUÍA,affected,50859,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2019,SEQUÍA,affected,53,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2020,SEQUÍA,affected,32894,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2021,SEQUÍA,affected,42,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2022,SEQUÍA,affected,41542,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2023,SEQUÍA,affected,213303,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2024,SEQUÍA,affected,50340,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2015,SISMO,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2016,SISMO,affected,2152,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2017,SISMO,affected,1,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2018,SISMO,affected,470,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2019,SISMO,affected,87,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2020,SISMO,affected,3,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2021,SISMO,affected,768,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2022,SISMO,affected,57,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2023,SISMO,affected,2,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2024,SISMO,affected,3,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2015,TORMENTA ELÉCTRICA,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2016,TORMENTA ELÉCTRICA,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2017,TORMENTA ELÉCTRICA,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2018,TORMENTA ELÉCTRICA,affected,6,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2019,TORMENTA ELÉCTRICA,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2020,TORMENTA ELÉCTRICA,affected,1,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2021,TORMENTA ELÉCTRICA,affected,3,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2022,TORMENTA ELÉCTRICA,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2023,TORMENTA ELÉCTRICA,affected,2,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2024,TORMENTA ELÉCTRICA,affected,1,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2015,VIENTOS FUERTES,affected,517,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2016,VIENTOS FUERTES,affected,2260,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2017,VIENTOS FUERTES,affected,447,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2018,VIENTOS FUERTES,affected,307,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2019,VIENTOS FUERTES,affected,982,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2020,VIENTOS FUERTES,affected,5119,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2021,VIENTOS FUERTES,affected,3096,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2022,VIENTOS FUERTES,affected,1430,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2023,VIENTOS FUERTES,affected,4493,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2024,VIENTOS FUERTES,affected,8612,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2015,CONTAMINACIÓN,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2016,CONTAMINACIÓN,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2017,CONTAMINACIÓN,affected,52,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2018,CONTAMINACIÓN,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2019,CONTAMINACIÓN,affected,1111,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2020,CONTAMINACIÓN,affected,7,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2021,CONTAMINACIÓN,affected,511,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2022,CONTAMINACIÓN,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2023,CONTAMINACIÓN,affected,714,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2024,CONTAMINACIÓN,affected,11345,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2015,DERRAME DE SUSTANCIAS PELIGROSAS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2016,DERRAME DE SUSTANCIAS PELIGROSAS,affected,16,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2017,DERRAME DE SUSTANCIAS PELIGROSAS,affected,1065,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2018,DERRAME DE SUSTANCIAS PELIGROSAS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2019,DERRAME DE SUSTANCIAS PELIGROSAS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2020,DERRAME DE SUSTANCIAS PELIGROSAS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2021,DERRAME DE SUSTANCIAS PELIGROSAS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2022,DERRAME DE SUSTANCIAS PELIGROSAS,affected,2,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2023,DERRAME DE SUSTANCIAS PELIGROSAS,affected,3,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2024,DERRAME DE SUSTANCIAS PELIGROSAS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2015,EXPLOSIÓN,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2016,EXPLOSIÓN,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2017,EXPLOSIÓN,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2018,EXPLOSIÓN,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2019,EXPLOSIÓN,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2020,EXPLOSIÓN,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2021,EXPLOSIÓN,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2022,EXPLOSIÓN,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2023,EXPLOSIÓN,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2024,EXPLOSIÓN,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2015,INCENDIO FORESTAL,affected,26,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2016,INCENDIO FORESTAL,affected,925,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2017,INCENDIO FORESTAL,affected,235,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2018,INCENDIO FORESTAL,affected,335,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2019,INCENDIO FORESTAL,affected,821,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2020,INCENDIO FORESTAL,affected,16311,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2021,INCENDIO FORESTAL,affected,3599,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2022,INCENDIO FORESTAL,affected,12930,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2023,INCENDIO FORESTAL,affected,3635,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2024,INCENDIO FORESTAL,affected,15963,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2015,INCENDIO URB. E INDUST.,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2016,INCENDIO URB. E INDUST.,affected,2,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2017,INCENDIO URB. E INDUST.,affected,1200,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2018,INCENDIO URB. E INDUST.,affected,14,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2019,INCENDIO URB. E INDUST.,affected,18,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2020,INCENDIO URB. E INDUST.,affected,147,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2021,INCENDIO URB. E INDUST.,affected,66,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2022,INCENDIO URB. E INDUST.,affected,34,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2023,INCENDIO URB. E INDUST.,affected,175,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2024,INCENDIO URB. E INDUST.,affected,54,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2015,OTROS,affected,30,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2016,OTROS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2017,OTROS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2018,OTROS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2019,OTROS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2020,OTROS,affected,1,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2021,OTROS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2022,OTROS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2023,OTROS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52
+2024,OTROS,affected,0,INDECI_compendio_estadistico_2025.pdf,Tabla 1.2.3.2,52

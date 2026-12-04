@@ -1,0 +1,163 @@
+﻿year,department,original_label,indicator,value,original_value,low_precision,ci_low,ci_high,source_file,table,pdf_page,printed_page
+2022,Peru,Total,Chronic malnutrition (stunting),11.7,"11,7",False,11.1,12.3,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Amazonas,Amazonas,Chronic malnutrition (stunting),21.7,"21,7",False,17.4,26.0,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Áncash,Áncash,Chronic malnutrition (stunting),13.9,"13,9",False,11.1,16.6,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Apurímac,Apurímac,Chronic malnutrition (stunting),17.9,"17,9",False,15.0,20.9,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Arequipa,Arequipa,Chronic malnutrition (stunting),4.8,"(4,8)",True,3.2,6.4,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Ayacucho,Ayacucho,Chronic malnutrition (stunting),19.2,"19,2",False,15.7,22.8,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Cajamarca,Cajamarca,Chronic malnutrition (stunting),19.6,"19,6",False,16.4,22.8,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Callao,Prov. Const. del Callao,Chronic malnutrition (stunting),4.6,"(4,6)",True,3.2,6.0,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Cusco,Cusco,Chronic malnutrition (stunting),12.2,"12,2",False,9.6,14.8,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Huancavelica,Huancavelica,Chronic malnutrition (stunting),29.9,"29,9",False,25.8,34.0,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Huánuco,Huánuco,Chronic malnutrition (stunting),19.0,"19,0",False,15.9,22.2,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Ica,Ica,Chronic malnutrition (stunting),6.5,"(6,5)",True,4.0,8.9,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Junín,Junín,Chronic malnutrition (stunting),16.8,"16,8",False,13.9,19.7,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,La Libertad,La Libertad,Chronic malnutrition (stunting),15.6,"15,6",False,12.0,19.1,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Lambayeque,Lambayeque,Chronic malnutrition (stunting),9.5,"9,5",False,7.0,12.0,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Metropolitan Lima,Lima Metropolitana,Chronic malnutrition (stunting),3.7,"3,7",False,2.8,4.6,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Lima Region,Departamento de Lima,Chronic malnutrition (stunting),8.1,"8,1",False,6.2,10.1,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Loreto,Loreto,Chronic malnutrition (stunting),21.8,"21,8",False,18.4,25.1,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Madre de Dios,Madre de Dios,Chronic malnutrition (stunting),7.1,"(7,1)",True,5.0,9.3,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Moquegua,Moquegua,Chronic malnutrition (stunting),2.9,"(2,9)",True,1.7,4.0,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Pasco,Pasco,Chronic malnutrition (stunting),16.9,"16,9",False,12.5,21.2,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Piura,Piura,Chronic malnutrition (stunting),13.0,"13,0",False,10.0,16.1,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Puno,Puno,Chronic malnutrition (stunting),11.2,"11,2",False,8.5,13.9,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,San Martín,San Martín,Chronic malnutrition (stunting),11.7,"11,7",False,8.8,14.6,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Tacna,Tacna,Chronic malnutrition (stunting),2.8,"(2,8)",True,1.6,3.9,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Tumbes,Tumbes,Chronic malnutrition (stunting),6.9,"6,9",False,5.1,8.7,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Ucayali,Ucayali,Chronic malnutrition (stunting),19.7,"19,7",False,16.2,23.2,INEI-ENDES_2022.pdf,Cuadro N° 04A,50,48
+2022,Peru,Total,Anaemia 6-35 months,42.4,"42,4",False,41.2,43.6,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Amazonas,Amazonas,Anaemia 6-35 months,42.5,"42,5",False,36.7,48.4,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Áncash,Áncash,Anaemia 6-35 months,40.7,"40,7",False,35.8,45.5,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Apurímac,Apurímac,Anaemia 6-35 months,52.1,"52,1",False,47.0,57.2,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Arequipa,Arequipa,Anaemia 6-35 months,34.4,"34,4",False,29.4,39.3,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Ayacucho,Ayacucho,Anaemia 6-35 months,50.7,"50,7",False,46.0,55.4,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Cajamarca,Cajamarca,Anaemia 6-35 months,38.2,"38,2",False,33.9,42.4,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Callao,Prov. Const. del Callao,Anaemia 6-35 months,34.8,"34,8",False,30.0,39.7,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Cusco,Cusco,Anaemia 6-35 months,51.3,"51,3",False,45.8,56.7,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Huancavelica,Huancavelica,Anaemia 6-35 months,65.0,"65,0",False,59.6,70.5,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Huánuco,Huánuco,Anaemia 6-35 months,51.8,"51,8",False,46.7,57.0,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Ica,Ica,Anaemia 6-35 months,32.7,"32,7",False,27.6,37.7,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Junín,Junín,Anaemia 6-35 months,42.9,"42,9",False,36.7,49.0,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,La Libertad,La Libertad,Anaemia 6-35 months,36.1,"36,1",False,31.4,40.7,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Lambayeque,Lambayeque,Anaemia 6-35 months,36.2,"36,2",False,31.3,41.1,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Metropolitan Lima,Lima Metropolitana,Anaemia 6-35 months,33.9,"33,9",False,30.6,37.2,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Lima Region,Departamento de Lima,Anaemia 6-35 months,40.2,"40,2",False,35.2,45.2,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Loreto,Loreto,Anaemia 6-35 months,63.1,"63,1",False,58.6,67.7,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Madre de Dios,Madre de Dios,Anaemia 6-35 months,60.5,"60,5",False,56.0,64.9,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Moquegua,Moquegua,Anaemia 6-35 months,28.5,"28,5",False,23.6,33.4,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Pasco,Pasco,Anaemia 6-35 months,56.7,"56,7",False,50.8,62.7,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Piura,Piura,Anaemia 6-35 months,38.0,"38,0",False,32.8,43.2,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Puno,Puno,Anaemia 6-35 months,67.2,"67,2",False,61.5,73.0,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,San Martín,San Martín,Anaemia 6-35 months,47.5,"47,5",False,42.5,52.5,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Tacna,Tacna,Anaemia 6-35 months,31.3,"31,3",False,26.3,36.3,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Tumbes,Tumbes,Anaemia 6-35 months,40.5,"40,5",False,35.8,45.3,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2022,Ucayali,Ucayali,Anaemia 6-35 months,65.8,"65,8",False,61.1,70.4,INEI-ENDES_2022.pdf,Cuadro N° 06A,54,52
+2023,Peru,Total,Chronic malnutrition (stunting),11.5,"11,5",False,11.0,12.1,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Amazonas,Amazonas,Chronic malnutrition (stunting),19.9,"19,9",False,15.4,24.5,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Áncash,Áncash,Chronic malnutrition (stunting),12.9,"12,9",False,10.0,15.7,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Apurímac,Apurímac,Chronic malnutrition (stunting),18.9,"18,9",False,15.4,22.3,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Arequipa,Arequipa,Chronic malnutrition (stunting),4.7,"(4,7)",True,2.3,7.2,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Ayacucho,Ayacucho,Chronic malnutrition (stunting),16.7,"16,7",False,13.8,19.6,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Cajamarca,Cajamarca,Chronic malnutrition (stunting),18.6,"18,6",False,15.2,22.1,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Callao,Prov. Const. del Callao,Chronic malnutrition (stunting),5.6,"(5,6)",True,3.8,7.5,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Cusco,Cusco,Chronic malnutrition (stunting),9.5,"9,5",False,6.9,12.1,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Huancavelica,Huancavelica,Chronic malnutrition (stunting),26.1,"26,1",False,22.6,29.7,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Huánuco,Huánuco,Chronic malnutrition (stunting),17.5,"17,5",False,14.4,20.6,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Ica,Ica,Chronic malnutrition (stunting),7.3,"7,3",False,5.2,9.5,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Junín,Junín,Chronic malnutrition (stunting),15.2,"15,2",False,11.6,18.8,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,La Libertad,La Libertad,Chronic malnutrition (stunting),14.0,"14,0",False,10.9,17.1,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Lambayeque,Lambayeque,Chronic malnutrition (stunting),12.5,"12,5",False,9.0,16.0,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Metropolitan Lima,Lima Metropolitana,Chronic malnutrition (stunting),4.8,"4,8",False,3.7,5.9,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Lima Region,Departamento de Lima,Chronic malnutrition (stunting),8.5,"8,5",False,6.4,10.7,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Loreto,Loreto,Chronic malnutrition (stunting),21.7,"21,7",False,18.3,25.1,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Madre de Dios,Madre de Dios,Chronic malnutrition (stunting),7.0,"(7,0)",True,4.9,9.1,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Moquegua,Moquegua,Chronic malnutrition (stunting),2.5,"(2,5)",True,0.9,4.1,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Pasco,Pasco,Chronic malnutrition (stunting),14.7,"14,7",False,11.8,17.7,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Piura,Piura,Chronic malnutrition (stunting),11.5,"11,5",False,9.3,13.7,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Puno,Puno,Chronic malnutrition (stunting),11.4,"11,4",False,8.5,14.4,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,San Martín,San Martín,Chronic malnutrition (stunting),10.8,"10,8",False,8.5,13.1,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Tacna,Tacna,Chronic malnutrition (stunting),3.2,"(3,2)",True,2.0,4.5,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Tumbes,Tumbes,Chronic malnutrition (stunting),10.5,"10,5",False,8.0,12.9,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Ucayali,Ucayali,Chronic malnutrition (stunting),19.1,"19,1",False,15.9,22.3,INEI-ENDES_2023.pdf,Cuadro N° 04A,50,48
+2023,Peru,Total,Anaemia 6-35 months,43.1,"43,1",False,41.9,44.3,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Amazonas,Amazonas,Anaemia 6-35 months,44.5,"44,5",False,39.0,50.1,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Áncash,Áncash,Anaemia 6-35 months,42.2,"42,2",False,35.8,48.6,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Apurímac,Apurímac,Anaemia 6-35 months,55.8,"55,8",False,49.1,62.6,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Arequipa,Arequipa,Anaemia 6-35 months,40.2,"40,2",False,34.9,45.4,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Ayacucho,Ayacucho,Anaemia 6-35 months,51.5,"51,5",False,45.6,57.3,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Cajamarca,Cajamarca,Anaemia 6-35 months,34.9,"34,9",False,28.7,41.1,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Callao,Prov. Const. del Callao,Anaemia 6-35 months,37.8,"37,8",False,32.5,43.2,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Cusco,Cusco,Anaemia 6-35 months,49.9,"49,9",False,42.5,57.3,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Huancavelica,Huancavelica,Anaemia 6-35 months,56.6,"56,6",False,50.7,62.5,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Huánuco,Huánuco,Anaemia 6-35 months,47.3,"47,3",False,42.3,52.3,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Ica,Ica,Anaemia 6-35 months,38.0,"38,0",False,33.3,42.7,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Junín,Junín,Anaemia 6-35 months,49.2,"49,2",False,43.3,55.1,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,La Libertad,La Libertad,Anaemia 6-35 months,38.8,"38,8",False,33.6,44.0,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Lambayeque,Lambayeque,Anaemia 6-35 months,35.4,"35,4",False,30.7,40.1,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Metropolitan Lima,Lima Metropolitana,Anaemia 6-35 months,34.7,"34,7",False,31.1,38.3,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Lima Region,Departamento de Lima,Anaemia 6-35 months,47.9,"47,9",False,41.3,54.5,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Loreto,Loreto,Anaemia 6-35 months,58.1,"58,1",False,53.6,62.6,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Madre de Dios,Madre de Dios,Anaemia 6-35 months,58.3,"58,3",False,52.2,64.4,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Moquegua,Moquegua,Anaemia 6-35 months,35.6,"35,6",False,31.0,40.1,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Pasco,Pasco,Anaemia 6-35 months,52.0,"52,0",False,45.6,58.3,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Piura,Piura,Anaemia 6-35 months,39.7,"39,7",False,35.0,44.4,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Puno,Puno,Anaemia 6-35 months,70.4,"70,4",False,64.4,76.5,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,San Martín,San Martín,Anaemia 6-35 months,42.6,"42,6",False,37.7,47.5,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Tacna,Tacna,Anaemia 6-35 months,33.7,"33,7",False,29.0,38.4,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Tumbes,Tumbes,Anaemia 6-35 months,45.1,"45,1",False,40.3,49.9,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2023,Ucayali,Ucayali,Anaemia 6-35 months,59.4,"59,4",False,54.4,64.5,INEI-ENDES_2023.pdf,Cuadro N° 06A,54,52
+2024,Peru,Total,Chronic malnutrition (stunting),12.1,12.1,False,11.5,12.8,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Amazonas,Amazonas,Chronic malnutrition (stunting),20.4,20.4,False,16.4,24.4,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Áncash,Áncash,Chronic malnutrition (stunting),13.5,13.5,False,10.7,16.2,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Apurímac,Apurímac,Chronic malnutrition (stunting),15.7,15.7,False,12.7,18.7,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Arequipa,Arequipa,Chronic malnutrition (stunting),5.6,"(5,6)",True,3.7,7.6,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Ayacucho,Ayacucho,Chronic malnutrition (stunting),17.0,17.0,False,14.3,19.7,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Cajamarca,Cajamarca,Chronic malnutrition (stunting),20.4,20.4,False,16.6,24.3,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Callao,Prov. Const. del Callao,Chronic malnutrition (stunting),6.2,6.2,False,4.4,7.9,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Cusco,Cusco,Chronic malnutrition (stunting),12.1,12.1,False,9.0,15.2,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Huancavelica,Huancavelica,Chronic malnutrition (stunting),24.0,24.0,False,20.4,27.6,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Huánuco,Huánuco,Chronic malnutrition (stunting),16.5,16.5,False,13.3,19.6,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Ica,Ica,Chronic malnutrition (stunting),7.6,7.6,False,5.5,9.7,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Junín,Junín,Chronic malnutrition (stunting),17.8,17.8,False,13.7,22.0,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,La Libertad,La Libertad,Chronic malnutrition (stunting),16.8,16.8,False,12.6,20.9,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Lambayeque,Lambayeque,Chronic malnutrition (stunting),13.1,13.1,False,9.9,16.3,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Metropolitan Lima,Lima Metropolitana,Chronic malnutrition (stunting),4.3,4.3,False,3.3,5.4,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Lima Region,Departamento de Lima,Chronic malnutrition (stunting),6.3,"(6,3)",True,4.4,8.1,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Loreto,Loreto,Chronic malnutrition (stunting),19.5,19.5,False,16.3,22.8,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Madre de Dios,Madre de Dios,Chronic malnutrition (stunting),8.4,8.4,False,6.0,10.9,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Moquegua,Moquegua,Chronic malnutrition (stunting),2.7,"(2,7)",True,1.3,4.1,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Pasco,Pasco,Chronic malnutrition (stunting),14.1,14.1,False,11.1,17.0,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Piura,Piura,Chronic malnutrition (stunting),14.3,14.3,False,11.3,17.3,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Puno,Puno,Chronic malnutrition (stunting),11.5,11.5,False,8.2,14.8,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,San Martín,San Martín,Chronic malnutrition (stunting),10.0,10.0,False,7.9,12.1,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Tacna,Tacna,Chronic malnutrition (stunting),2.9,"(2,9)",True,1.5,4.3,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Tumbes,Tumbes,Chronic malnutrition (stunting),10.4,10.4,False,8.2,12.5,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Ucayali,Ucayali,Chronic malnutrition (stunting),19.4,19.4,False,16.0,22.8,INEI-ENDES_2024.pdf,Cuadro N° 04A,52,50
+2024,Peru,Total,Anaemia 6-35 months,43.7,43.7,False,42.5,45.0,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Amazonas,Amazonas,Anaemia 6-35 months,47.1,47.1,False,42.2,52.0,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Áncash,Áncash,Anaemia 6-35 months,47.0,47.0,False,40.5,53.6,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Apurímac,Apurímac,Anaemia 6-35 months,58.7,58.7,False,52.9,64.4,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Arequipa,Arequipa,Anaemia 6-35 months,44.2,44.2,False,39.4,49.1,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Ayacucho,Ayacucho,Anaemia 6-35 months,51.0,51.0,False,45.9,56.1,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Cajamarca,Cajamarca,Anaemia 6-35 months,38.4,38.4,False,33.8,43.0,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Callao,Prov. Const. del Callao,Anaemia 6-35 months,34.9,34.9,False,29.1,40.7,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Cusco,Cusco,Anaemia 6-35 months,53.8,53.8,False,46.2,61.4,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Huancavelica,Huancavelica,Anaemia 6-35 months,55.1,55.1,False,49.0,61.2,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Huánuco,Huánuco,Anaemia 6-35 months,44.9,44.9,False,40.1,49.6,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Ica,Ica,Anaemia 6-35 months,39.4,39.4,False,34.4,44.3,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Junín,Junín,Anaemia 6-35 months,50.5,50.5,False,44.5,56.4,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,La Libertad,La Libertad,Anaemia 6-35 months,36.0,36.0,False,30.6,41.3,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Lambayeque,Lambayeque,Anaemia 6-35 months,36.5,36.5,False,31.7,41.3,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Metropolitan Lima,Lima Metropolitana,Anaemia 6-35 months,32.9,32.9,False,29.3,36.5,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Lima Region,Departamento de Lima,Anaemia 6-35 months,42.4,42.4,False,36.7,48.0,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Loreto,Loreto,Anaemia 6-35 months,62.0,62.0,False,56.9,67.0,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Madre de Dios,Madre de Dios,Anaemia 6-35 months,56.3,56.3,False,51.0,61.7,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Moquegua,Moquegua,Anaemia 6-35 months,39.0,39.0,False,34.1,44.0,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Pasco,Pasco,Anaemia 6-35 months,54.4,54.4,False,48.3,60.4,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Piura,Piura,Anaemia 6-35 months,42.4,42.4,False,38.1,46.8,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Puno,Puno,Anaemia 6-35 months,76.0,76.0,False,70.7,81.4,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,San Martín,San Martín,Anaemia 6-35 months,38.4,38.4,False,32.7,44.0,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Tacna,Tacna,Anaemia 6-35 months,35.7,35.7,False,30.1,41.2,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Tumbes,Tumbes,Anaemia 6-35 months,45.6,45.6,False,41.0,50.2,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
+2024,Ucayali,Ucayali,Anaemia 6-35 months,54.6,54.6,False,50.1,59.2,INEI-ENDES_2024.pdf,Cuadro N° 06A,56,54
