@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>When disasters hit Peru's farms | Valery Maco</title>
+  <meta name="description" content="A data science project on disasters, El Niño, crop losses and child nutrition in Peru.">
+
+  <!-- Fonts: Geist (headings) and Geist Sans (text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- The look of the page: the same file is used by index.html -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Vega-Lite: the same versions as in class -->
+  <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
+</head>
+
+<body>
+  <!-- A thin band of the El Niño stripes at the top of every page (drawn by stripes.js) -->
+  <div class="stripes stripes-top" aria-hidden="true"></div>
+
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site">
+    <a class="site-name" href="index.html">Valery Maco</a>
+    <nav aria-label="Main">
+      <a href="index.html">Portfolio</a>
+      <a href="project.html" aria-current="page">Final project</a>
+    </nav>
+  </header>
+
+  <main id="content">
+
+    <!-- ===================== OPENING: PHOTO, STRIPES AND TITLE ===================== -->
+    <figure class="hero-image">
+      <img src="https://eoimages.gsfc.nasa.gov/images/imagerecords/89000/89978/peru_oli_2017094.jpg"
+           alt="Landsat satellite image of flood waters near the town of Parachique, in Piura, northern Peru, on 4 April 2017.">
+      <div class="stripes stripes-band" role="img"
+           aria-label="Yearly sea temperature off Peru's coast, 1950 to 2025: red years are warmer than normal, blue years colder. The darkest red stripes are 1983, 1997 and 2023."></div>
+      <figcaption>
+        Flood waters near Parachique, Piura, on 4 April 2017, during the coastal El Niño. Below the image, the sea off
+        Peru's coast since 1950: each stripe is a year, red warmer than normal and blue colder. The darkest reds are the
+        great El Niños of 1983, 1997 and 2023.
+        <span class="credit">Image: NASA Earth Observatory (Jesse Allen), Landsat data from the U.S. Geological Survey. Stripes: IGP, ICEN.</span>
+      </figcaption>
+    </figure>
+
+    <h1>When disasters hit Peru's farms, do children pay the price?</h1>
+    <p class="dek">Floods, frost and drought destroy crops in Peru every year, and El Niño makes some years far worse.
+      This project follows the chain from the field to children's health.</p>
+    <p class="byline">Valery Maco, final project for PP434 Automated Data Visualisation for Policymaking, December 2026</p>
+
+    <!-- ===================== AIMS ===================== -->
+    <section aria-labelledby="aims">
+      <h2 id="aims">Aims</h2>
+      <p>In rural Peru a lost harvest means less food and less income. The project asks three questions: how much farmland
+        do disasters hit, and where; how El Niño changes that picture; and whether the regions that lose most crops also have
+        more anaemic and stunted children.</p>
+      <p>The question is urgent: in its statement of 30 November 2026, <a href="https://www.gob.pe/institucion/senamhi/colecciones/1308-comunicados-enfen">ENFEN</a>
+        expected an extraordinary coastal El Niño to last until February 2027.</p>
+    </section>
+
+    <!-- ===================== 1. THE SHOCK ===================== -->
+    <section aria-labelledby="shock">
+      <h2 id="shock"><span class="step">1</span> The shock: how much farmland do disasters hit?</h2>
+      <p>INDECI records the hectares of crops lost or affected in every emergency. Raw hectares mostly show which regions farm the
+        most, so the map divides them by each region's harvested area that year, from MIDAGRI.</p>
+
+      <figure class="chart">
+        <div class="chart-panel"><div id="s1_crop_damage_map"></div></div>
+        <figcaption>
+          On the northern coast, damage came only with El Niño: Lambayeque and Tumbes had under 1% of their farmland lost or
+          damaged in 2022 and early 2024, but a fifth or more in January–June 2023. In the La Niña year of 2022, frost and
+          drought hit the southern Andes instead.
+          <span class="chart-links"><a href="https://github.com/valerymaco/valerymaco.github.io/tree/main/Complete%20data%20Portfolio">Data</a> <a href="https://github.com/valerymaco/valerymaco.github.io/blob/main/Project_charts.ipynb">Code</a></span>
+        </figcaption>
+      </figure>
+
+      <figure class="chart">
+        <div class="chart-panel"><div id="s1_hazards_el_nino"></div></div>
+        <figcaption>
+          The two worst years since 2015, 2016 and 2023, both came with a coastal El Niño. The damage differs: floods and
+          landslides peaked in 2017 and 2023, drought in 2016 and 2023.
+          <span class="chart-links"><a href="https://github.com/valerymaco/valerymaco.github.io/tree/main/Complete%20data%20Portfolio">Data</a> <a href="https://github.com/valerymaco/valerymaco.github.io/blob/main/Project_charts.ipynb">Code</a></span>
+        </figcaption>
+      </figure>
+
+      <figure class="chart">
+        <div class="chart-panel"><div id="s1_el_nino_scatter"></div></div>
+        <figcaption>
+          Rain damage tends to be higher when the sea is warmer in January–April (r = 0.58); frost damage shows no link
+          (r = −0.02). With ten years this is a signal, not proof (p = 0.08).
+          <span class="chart-links"><a href="https://github.com/valerymaco/valerymaco.github.io/tree/main/Complete%20data%20Portfolio">Data</a> <a href="https://github.com/valerymaco/valerymaco.github.io/blob/main/Project_charts.ipynb">Code</a></span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- ===================== 2. THE HARVEST ===================== -->
+    <section aria-labelledby="harvest">
+      <h2 id="harvest"><span class="step">2</span> The harvest: does the damage show up in production?</h2>
+      <!-- Short introduction to come -->
+
+      <figure class="chart">
+        <div class="chart-panel"><div id="s2_icen_growth"></div></div>
+        <figcaption>
+          Since 1950, no year with a strong coastal El Niño (ICEN of 1.7 °C or more) has seen farm output grow more than
+          4.4%, against up to 13.3% in other years. Fishing shows the same pattern: 17.6% at most, against 61.3%.
+          <span class="chart-links"><a href="https://github.com/valerymaco/valerymaco.github.io/tree/main/Complete%20data%20Portfolio">Data</a> <a href="https://github.com/valerymaco/valerymaco.github.io/blob/main/Project_charts.ipynb">Code</a></span>
+        </figcaption>
+      </figure>
+
+      <!-- SPACE FOR A CHART: to add it, replace this <figure> with one like those above, and add its file to the list at the end -->
+      <figure class="chart">
+        <div class="placeholder">Chart to come</div>
+      </figure>
+    </section>
+
+    <!-- ===================== 3. HOUSEHOLDS (ENAHO) ===================== -->
+    <section aria-labelledby="section3">
+      <h2 id="section3"><span class="step">3</span> <span class="todo">Title to come</span></h2>
+      <!-- Short introduction to come -->
+
+      <!-- SPACE FOR A CHART -->
+      <figure class="chart">
+        <div class="placeholder">Chart to come</div>
+      </figure>
+    </section>
+
+    <!-- ===================== 4. CHILDREN (ENDES) ===================== -->
+    <section aria-labelledby="section4">
+      <h2 id="section4"><span class="step">4</span> <span class="todo">Title to come</span></h2>
+      <!-- Short introduction to come -->
+
+      <!-- SPACE FOR A CHART -->
+      <figure class="chart">
+        <div class="placeholder">Chart to come</div>
+      </figure>
+
+      <!-- SPACE FOR A CHART -->
+      <figure class="chart">
+        <div class="placeholder">Chart to come</div>
+      </figure>
+    </section>
+
+    <!-- ===================== CONCLUSIONS ===================== -->
+    <section aria-labelledby="conclusions">
+      <h2 id="conclusions">Conclusions</h2>
+      <!-- SPACE FOR TEXT: write the conclusions once sections 2 to 4 are in -->
+      <div class="placeholder placeholder-text">Text to come</div>
+    </section>
+
+    <!-- ===================== DATA AND TOOLS ===================== -->
+    <section aria-labelledby="data">
+      <h2 id="data">Data and tools</h2>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th scope="col">Source</th><th scope="col">What it gives</th><th scope="col">How it was collected</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>INDECI, Compendio Estadístico</td><td>Crop hectares lost and affected, by department (2022–2024) and by hazard (2015–2024)</td>
+                <td>Tables read from the PDF reports with Python (<a href="https://github.com/valerymaco/valerymaco.github.io/blob/main/INDECI_crop_dramage.ipynb">notebook</a>)</td></tr>
+            <tr><td>MIDAGRI-SIEA</td><td>Monthly sown and harvested area and production, by department and crop, 2022–2024</td>
+                <td>Queried from the public Power BI dashboard and checked against the official anuarios (<a href="https://github.com/valerymaco/valerymaco.github.io/blob/main/Cropdata.ipynb">notebook</a>)</td></tr>
+            <tr><td>IGP</td><td>Coastal El Niño Index (ICEN) since 1950 and the list of El Niño and La Niña events</td>
+                <td>Text file and web table (<a href="http://met.igp.gob.pe/elnino/lista_eventos.html">source</a>)</td></tr>
+            <tr><td>BCRP</td><td>Yearly growth of farm and fishing output, since 1950</td>
+                <td>From the BCRP statistics API, saved to this repository because the API blocks requests from Colab</td></tr>
+            <tr><td>INEI, ENDES</td><td>Anaemia and stunting in children, by department, 2022–2024</td>
+                <td><a href="https://github.com/valerymaco/valerymaco.github.io/blob/main/ENDES_anemia.ipynb">Notebook</a></td></tr>
+            <tr><td>INEI, ENAHO</td><td>Household income and food</td><td>In progress</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>I cleaned the data with pandas in Google Colab and drew the charts with Altair (Vega-Lite). Three problems shaped the results:</p>
+      <ul>
+        <li>The Power BI dashboard repeats some rows two to four times. The notebook finds and corrects the duplicates.</li>
+        <li>National totals match the anuarios, but Ayacucho does not: the dashboard has about a third of its harvested area.
+          The map uses the anuario for 2022–23 and a dashboard figure adjusted for that gap in 2024.</li>
+        <li>INDECI's department tables cover different periods (all of 2022, January–June of 2023 and 2024), so the map shows one period at a time.</li>
+      </ul>
+
+      <p><strong>To rerun the project:</strong> each data notebook downloads its source and saves a clean CSV to
+        <a href="https://github.com/valerymaco/valerymaco.github.io/tree/main/Complete%20data%20Portfolio">this folder</a>; the
+        <a href="https://github.com/valerymaco/valerymaco.github.io/blob/main/Project_charts.ipynb">charts notebook</a> reads those
+        files, so rerunning it updates every chart. Department boundaries:
+        <a href="https://github.com/juaneladio/peru-geojson">juaneladio/peru-geojson</a>, copied to this repository.
+        All code and data: <a href="https://github.com/valerymaco/valerymaco.github.io">github.com/valerymaco/valerymaco.github.io</a>.</p>
+    </section>
+
+  </main>
+
+  <footer class="site">
+    <p>Valery Maco, 2026. Code and data on <a href="https://github.com/valerymaco/valerymaco.github.io">GitHub</a>.</p>
+  </footer>
+
+  <!-- Draws the stripes -->
+  <script src="stripes.js"></script>
+
+  <!-- Embeds every chart with one loop: the key is the id of the <div>, the value is the chart file.
+       To add a chart: put its <figure> in the page and add one line here. -->
+  <script>
+    const charts = {
+      "s1_crop_damage_map": "charts/s1_crop_damage_map.json",
+      "s1_hazards_el_nino": "charts/s1_hazards_el_nino.json",
+      "s1_el_nino_scatter": "charts/s1_el_nino_scatter.json",
+      "s2_icen_growth": "charts/s2_icen_growth.json",
+    };
+
+    const options = {renderer: "svg", actions: {export: true, source: false, compiled: false, editor: false}};
+
+    for (const [id, file] of Object.entries(charts)) {
+      vegaEmbed("#" + id, file, options).catch(() => {
+        // If a chart file is missing, say which one instead of leaving a blank space
+        document.getElementById(id).innerHTML =
+          '<p class="chart-missing">This chart did not load. Check that this file exists: <code>' + file + '</code></p>';
+      });
+    }
+  </script>
+</body>
+</html>
