@@ -175,7 +175,7 @@ figure.chart figcaption {
 /* The buttons Vega-Lite draws under interactive charts */
 .vega-bindings {
   margin-top: 0.9rem;
-  font-family: "Alegreya Sans", "Gill Sans", "Segoe UI", system-ui, sans-serif;
+  font-family: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
   font-size: 0.98rem;
   color: var(--chart-ink);
 }
