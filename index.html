@@ -1,257 +1,193 @@
 <!DOCTYPE html>
-<html>
-
-<!-- Richard Davies, Data Science -->
-
-<!-- CODING LESSON NUMBER 1 -->
-<!-- Commenting your code is vital, vital, vital -->
-
-<!-- This is how you add comments to HTML -->
-
-<!-- You can also include
-multi - line comments
-if you find that useful -->
-
-<!-- To turn text into a comment, use the=is short-cut: CTRL & the "/" key (command + "/" on Mac)-->
-
-
-<!-- HOW HTML WORKS - THE BASICS -->
-<!-- HTML files have two fundamental parts. (1) The head, (2) The body -->
-
-<!-- The head contains things that you do not see on the page -->
-
+<html lang="en">
 <head>
-    <title>Page Title</title>
-<head>    
-    <!-- The head tag links to resources our page needs and defines information about it. Tags in the <head> aren't displayed on the page. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Valery Maco | Data visualisation portfolio</title>
+  <meta name="description" content="Charts and data projects by Valery Maco for PP434, Automated Data Visualisation for Policymaking.">
 
-    <!-- This is a link to a stylesheet which contains rules about how each element on the page should be defined-->
-    <!-- Try swapping to example3.css or another, and take a look at each example.css to see if you understand it-->
-    <link rel="stylesheet" type="text/css" href="Example2.css">
-    <title>My Portfolio</title> <!-- The title displayed in the browser tab, not on the page itself -->
+  <!-- Fonts: Alegreya (headings) and Alegreya Sans (text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
 
-    <!-- This is a link to the vega-lite packages which we're using to make graphs -->
-    <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
-    <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
-    <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
+  <!-- The look of the page: the same file is used by project.html -->
+  <link rel="stylesheet" href="style.css">
 
-    <style>
-        /* CSS styles can be defined here, or in a separate CSS file */
-        #chartGrid {
-            display: flex;
-        }
-        
-    </style>
+  <!-- Vega-Lite: the same versions as in class -->
+  <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
 </head>
 
-<body> 
-<!-- The body tag contains the elements that visitors to our page will see. -->
-    <h1 class="big" style="margin-bottom: 0px;"> <!-- We have added a class to the header called "big" which we can use to style it in the CSS -->
-        <!-- This is a header, it is the largest text on the page -->
-        Valery Maco
-    </h1>
-    <p style="margin-top: 0px; color: darkblue">
-        <!-- we're setting the margin to 0px so the header and authour name are close together -->
-        Valery Maco | <a href="https://www.linkedin.com/in/valery-maco-palacios-532a83180/">LinkedIn</a> | <a
-            href="https://www.github.com/valery-maco-palacios-532a83180">GitHub</a>
-    </p>
-    <h3 class="small"> <!-- We have added a class to the header called "small" which we can use to style it in the CSS -->
-        This page acts as your portfolio of charts. You can use it as a good starting point to display your work but make sure to customise it to make it your own, or even start from scratch.  
-    </h3>
+<body>
+  <!-- A thin band of the El Niño stripes at the top of every page (drawn by stripes.js) -->
+  <div class="stripes stripes-top" aria-hidden="true"></div>
 
-    <!-- We're organising the page into sections, with each section containing a chart, title and a description -->
-        <div class="chart-description">
-            <h2>Task 1</h2>
-            <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
-                Hosting. Display charts in your own site 
-                Two charts from Richard Davies' library were integrated.
-            </p>
-        </div>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site">
+    <a class="site-name" href="index.html">Valery Maco</a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Portfolio</a>
+      <a href="project.html">Final project</a>
+    </nav>
+  </header>
 
-        <!-- This element will contain our vega-lite chart -->
-        <figure id="Location1"></figure> <!-- we give it an id so we can put a vega-lite graph here with VegaEmbed -->
-    </section>
- <section>
-        <div class="chart-description">
-            <h2>Another chart</h2>
-            <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
-                Two charts from Richard Davies' library were integrated.
-            </p>
-        </div>
+  <main id="content">
 
-        <!-- This element will contain our vega-lite chart -->
-        <figure id="Location4"></figure> <!-- we give it an id so we can put a vega-lite graph here with VegaEmbed -->
+    <!-- ===================== INTRODUCTION ===================== -->
+    <div class="intro">
+      <h1>Valery Maco</h1>
+      <p class="dek">Charts built for PP434, Automated Data Visualisation for Policymaking: from hosting a first chart
+        to scrapers, APIs and maps.</p>
+      <p class="contact">
+        <a href="https://www.linkedin.com/in/valery-maco-palacios-532a83180/">LinkedIn</a>
+        <a href="https://github.com/valerymaco">GitHub</a>
+      </p>
+    </div>
 
-        <section>
-            <h2>Task 2</h2>
-            <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
-                Economic Observatory Data Graph usign Create Tool
-            </p>
-        </div>
+    <!-- ===================== FINAL PROJECT ===================== -->
+    <a class="project-link" href="project.html">
+      <div class="stripes stripes-small" role="img"
+           aria-label="Yearly sea temperature off Peru's coast, 1950 to 2025: red years are warmer than normal, blue years colder."></div>
+      <span class="project-label">Final project</span>
+      <span class="project-title">When disasters hit Peru's farms, do children pay the price?</span>
+      <span class="project-text">Crop losses, El Niño and child nutrition in Peru, with data from INDECI, MIDAGRI, IGP, the BCRP and INEI.</span>
+      <span class="project-cta">Read the project</span>
+    </a>
 
-        <!-- This element will contain our vega-lite chart -->
-        <figure id="Location3"></figure> <!-- we give it an id so we can put a vega-lite graph here with VegaEmbed -->
-
-    </section>
-    <section>
-        <div class="chart-description">
-            <h2>Task 2</h2>
-            <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
-                Building. Create your own visualisations
-            </p>
-        </div>
-
-        <!-- This element will contain our vega-lite chart -->
-        <figure id="Location2"></figure> <!-- we give it an id so we can put a vega-lite graph here with VegaEmbed -->
-
-    </section>
-
-        <section>
-        <div class="chart-description">
-            <h2>Task 6 - Week 4</h2>
-            <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
-                Transforming to long form data
-            </p>
-        </div>
-
-        <!-- This element will contain our vega-lite chart -->
-        <figure id="Location6"></figure> <!-- we give it an id so we can put a vega-lite graph here with VegaEmbed -->
-
- <section>
-        <div class="chart-description">
-            <h2>Task Week 4 </h2>
-            <p> <!-- This is a paragraph, it's the main way to display text on a web page -->
-                Scraping from World Bank Data
-            </p>
-        </div>
-
-        <!-- This element will contain our vega-lite chart -->
-        <figure id="Location7"></figure> <!-- we give it an id so we can put a vega-lite graph here with VegaEmbed -->
-
-    </section>
-    <!-- Do you want to add more sections? -->
-        <!-- Try copying pasting the section above -->
-        <!-- You'll need to change the id of the figure "<figure id="Location2"... -->
-        <!-- ... and add a new variable for the graph spec in the script at the bottom of the page -->
-
-
-        
-<!-- ===================== CC5. ACCESSING DATA: SCRAPER ===================== -->
-    <section>
-        <div class="chart-description">
-            <h2>CC5. Accessing data: Scraper</h2>
-            <p>
-                Scraped NOAA's Oceanic Niño Index table with BeautifulSoup. Challenges: repeated header rows,
-                an incomplete current year, and reshaping seasons from columns to long format.
-            </p>
-        </div>
-
-        <figure id="LocationScraper"></figure>
-
-        <p>
-            <strong>Google Colab notebook:</strong>
-            <a href="https://colab.research.google.com/drive/1Pv0OccmvPpK4n6MLseKP8LAdqBlkUMA3?usp=sharing">CC5 scraper notebook</a>
-        </p>
-    </section>
-            <!-- ===================== CC5. ACCESSING DATA: API ===================== -->
-    <section>
-        <div class="chart-description">
-            <h2>CC5. Accessing data: API</h2>
-            <p>
-                This chart has a live link to the World Bank API: the data is requested each time the page loads,
-                so the chart updates itself when the World Bank publishes new figures.
-            </p>
-        </div>
-
-        <figure id="LocationAPI"></figure>
-
-        <ul style="max-width: 700px;">
-            <li><strong>Base URL:</strong> https://api.worldbank.org/v2/</li>
-            <li><strong>Elements needed to call the data:</strong> after the base URL come the country
-                (<code>country/per</code>, Peru's three-letter code), the indicator
-                (<code>indicator/NE.EXP.GNFS.ZS</code>, exports of goods and services as % of GDP), and two
-                parameters after the "?": <code>format=json</code>, because the API returns XML by default, and
-                <code>per_page=100</code>, so every year since 1960 arrives on a single page (the default is 50).</li>
-            <li><strong>Data returned:</strong> JSON, but not tidy. The response is a list with two parts: the
-                first is metadata (page number, total observations, date of last update) and the second holds
-                the observations. Each observation is one country-year, but "country" and "indicator" are nested
-                objects (each with an "id" and a "value"), the year is stored as text, the most recent year comes
-                first, and missing years appear as null. In the Vega-Lite spec I select the second part with
-                <code>"property": "1"</code>, drop the null values and convert the year to a number.</li>
-            <li><strong>Full URL used:</strong>
-                <code style="word-break: break-all;">https://api.worldbank.org/v2/country/per/indicator/NE.EXP.GNFS.ZS?format=json&amp;per_page=100</code></li>
+    <!-- ===================== COURSEWORK ===================== -->
+    <section aria-labelledby="coursework">
+      <h2 id="coursework">Coursework</h2>
+      <nav aria-label="Coursework tasks">
+        <ul class="jump">
+          <li><a href="#cc1">CC1. Hosting</a></li>
+          <li><a href="#cc2">CC2. Building</a></li>
+          <li><a href="#week4">Week 4 exercises</a></li>
+          <li><a href="#cc5">CC5. Accessing data</a></li>
+          <li><a href="#cc7">CC7. Maps</a></li>
         </ul>
+      </nav>
+      <!-- Still to add: CC3, CC4, CC6 and CC8. The two interactive charts for CC9 are in the final project. -->
+
+      <!-- ---------- CC1 ---------- -->
+      <section class="task" id="cc1" aria-labelledby="h-cc1">
+        <h3 id="h-cc1">CC1. Hosting: display charts in your own site</h3>
+        <p>Two charts from Richard Davies' library, embedded straight from their source files.</p>
+        <figure class="chart">
+          <div class="chart-panel"><div id="Location1"></div></div>
+        </figure>
+        <figure class="chart">
+          <div class="chart-panel"><div id="Location4"></div></div>
+        </figure>
+      </section>
+
+      <!-- ---------- CC2 ---------- -->
+      <section class="task" id="cc2" aria-labelledby="h-cc2">
+        <h3 id="h-cc2">CC2. Building: create your own visualisations</h3>
+        <figure class="chart">
+          <div class="chart-panel"><div id="Location3"></div></div>
+          <figcaption>Economic Observatory data, charted with the Create tool.</figcaption>
+        </figure>
+        <figure class="chart">
+          <div class="chart-panel"><div id="Location2"></div></div>
+        </figure>
+      </section>
+
+      <!-- ---------- WEEK 4 ---------- -->
+      <section class="task" id="week4" aria-labelledby="h-week4">
+        <h3 id="h-week4">Week 4 exercises</h3>
+        <figure class="chart">
+          <div class="chart-panel"><div id="Location6"></div></div>
+          <figcaption>Transforming data to long form.</figcaption>
+        </figure>
+        <figure class="chart">
+          <div class="chart-panel"><div id="Location7"></div></div>
+          <figcaption>Agriculture as a share of GDP in Peru, Colombia and Ecuador, from the World Bank.</figcaption>
+        </figure>
+      </section>
+
+      <!-- ---------- CC5 ---------- -->
+      <section class="task" id="cc5" aria-labelledby="h-cc5">
+        <h3 id="h-cc5">CC5. Accessing data</h3>
+
+        <h4>Scraper</h4>
+        <p>I scraped NOAA's Oceanic Niño Index table with BeautifulSoup. The challenges were repeated header rows,
+          an incomplete current year, and reshaping the seasons from columns to long format.</p>
+        <figure class="chart">
+          <div class="chart-panel"><div id="LocationScraper"></div></div>
+          <figcaption><a href="https://colab.research.google.com/drive/1Pv0OccmvPpK4n6MLseKP8LAdqBlkUMA3?usp=sharing">Open the scraper notebook in Google Colab</a></figcaption>
+        </figure>
+
+        <h4>API</h4>
+        <p>This chart has a live link to the World Bank API: the data is requested each time the page loads, so the chart
+          updates itself when the World Bank publishes new figures.</p>
+        <figure class="chart">
+          <div class="chart-panel"><div id="LocationAPI"></div></div>
+        </figure>
+        <ul class="notes">
+          <li><strong>Base URL:</strong> <code>https://api.worldbank.org/v2/</code></li>
+          <li><strong>Elements needed to call the data:</strong> after the base URL come the country
+            (<code>country/per</code>, Peru's three-letter code), the indicator
+            (<code>indicator/NE.EXP.GNFS.ZS</code>, exports of goods and services as % of GDP), and two
+            parameters after the "?": <code>format=json</code>, because the API returns XML by default, and
+            <code>per_page=100</code>, so every year since 1960 arrives on a single page (the default is 50).</li>
+          <li><strong>Data returned:</strong> JSON, but not tidy. The response is a list with two parts: the first is
+            metadata (page number, total observations, date of last update) and the second holds the observations.
+            Each observation is one country-year, but "country" and "indicator" are nested objects (each with an "id"
+            and a "value"), the year is stored as text, the most recent year comes first, and missing years appear as
+            null. In the Vega-Lite spec I select the second part with <code>"property": "1"</code>, drop the null
+            values and convert the year to a number.</li>
+          <li><strong>Full URL used:</strong>
+            <code class="break">https://api.worldbank.org/v2/country/per/indicator/NE.EXP.GNFS.ZS?format=json&amp;per_page=100</code></li>
+        </ul>
+      </section>
+
+      <!-- ---------- CC7 ---------- -->
+      <section class="task" id="cc7" aria-labelledby="h-cc7">
+        <h3 id="h-cc7">CC7. Maps: base maps and choropleths</h3>
+        <p>The map seen in class.</p>
+        <figure class="chart">
+          <div class="chart-panel"><div id="Map1"></div></div>
+        </figure>
+      </section>
     </section>
 
-        <!-- ===================== CC7. MAPS ===================== -->
-    <section>
-        <div class="chart-description">
-            <h2>CC7. MAPS</h2>
-            <p>
-                Map seen in class
-            </p>
-        </div>
+  </main>
 
-        <figure id="Map1"></figure>
+  <footer class="site">
+    <p>Valery Maco, 2026. Code and data on <a href="https://github.com/valerymaco/valerymaco.github.io">GitHub</a>.</p>
+  </footer>
 
-    </section>
+  <!-- Draws the stripes -->
+  <script src="stripes.js"></script>
 
-    <!-- This is a script, it's a way to run JavaScript code on the page -->
-    <script>
-        // This is a comment in JavaScript - it's a different language to HTML and CSS
+  <!-- Embeds every chart with one loop: the key is the id of the <div>, the value is the chart file -->
+  <script>
+    const charts = {
+      "Location1": "https://raw.githubusercontent.com/EconomicsObservatory/courses/main/2/s2_chart2.json",
+      "Location4": "Graph2.json",
+      "Location3": "GraphEconomicObs.json",
+      "Location2": "https://raw.githubusercontent.com/RDeconomist/RDeconomist.github.io/refs/heads/main/charts/library/chartLine3.json",
+      "Location6": "taskweek4.json",
+      "Location7": "visualization.vl.json",
+      "LocationScraper": "scraperChart.json",
+      "LocationAPI": "apiChart.json",
+      "Map1": "guinness_2025.json",
+    };
 
-        let figure_1_spec = "https://raw.githubusercontent.com/EconomicsObservatory/courses/main/2/s2_chart2.json"; // We're storing the URL of the graph we want to display in a variable
-        // You should have a spec for a graph in this same folder. Just specify its name here, e.g. let figure_1_spec = "chart1.json"
+    const options = {renderer: "svg", actions: {export: true, source: false, compiled: false, editor: false}};
 
-        vegaEmbed('#Location1', figure_1_spec) // We're using the vegaEmbed function to put a graph in the element with id figure_1
-
-        let chart2 = "https://raw.githubusercontent.com/RDeconomist/RDeconomist.github.io/refs/heads/main/charts/library/chartLine3.json"; // We're storing the URL of the graph we want to display in a variable
-        // You should have a spec for a graph in this same folder. Just specify its name here, e.g. let figure_1_spec = "chart1.json"
-
-        vegaEmbed('#Location2', chart2)
-        
-        let chart5 = "GraphEconomicObs.json"; // We're storing the URL of the graph we want to display in a variable
-        // You should have a spec for a graph in this same folder. Just specify its name here, e.g. let figure_1_spec = "chart1.json"
-
-        vegaEmbed('#Location3', chart5)
-        
-         let chart3 = "taskweek4.json"; // We're storing the URL of the graph we want to display in a variable
-        // You should have a spec for a graph in this same folder. Just specify its name here, e.g. let figure_1_spec = "chart1.json"
-
-        vegaEmbed('#Location6', chart3)
-
-        
-         let chart4 = "Graph2.json"; // We're storing the URL of the graph we want to display in a variable
-        // You should have a spec for a graph in this same folder. Just specify its name here, e.g. let figure_1_spec = "chart1.json"
-
-        vegaEmbed('#Location4', chart4)
-        
-
-         let chart7 = "GraphAgriculture.json"; // We're storing the URL of the graph we want to display in a variable
-        // You should have a spec for a graph in this same folder. Just specify its name here, e.g. let figure_1_spec = "chart1.json"
-
-        vegaEmbed('#Location7', chart7)
-
-        let chartAPI = "apiChart.json";
-        vegaEmbed('#LocationAPI', chartAPI)
-
-         // CC5 - Scraper chart: NOAA's El Niño index, scraped in Google Colab
-        let chartScraper = "scraperChart.json";
-        vegaEmbed('#LocationScraper', chartScraper)
-
-      // CC7 - Maps:
-        let Map1 = "guinness_2025.json";
-        vegaEmbed('#Map1', Map1)
-        
-        // We're using the vegaEmbed function to put a graph in the element with id figure_1 
-        // Do you want to add more graphs?
-        // try defining a new variable for figure_2_spec, adding VegaEmbed for Location2, and adding a new section in the HTML
-        // e.g. 
-        // let figure_2_spec = ...
-        // vegaEmbed('#Location2', figure_2_spec)
-
-
-    </script>
+    for (const [id, file] of Object.entries(charts)) {
+      vegaEmbed("#" + id, file, options).catch(() => {
+        // If a chart file is missing, say which one instead of leaving a blank space
+        document.getElementById(id).innerHTML =
+          '<p class="chart-missing">This chart did not load. Check that this file exists: <code>' + file + '</code></p>';
+      });
+    }
+  </script>
+</body>
+</html>
 
 
 
