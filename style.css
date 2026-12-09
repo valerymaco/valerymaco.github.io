@@ -46,7 +46,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: "Alegreya Sans", "Gill Sans", "Segoe UI", system-ui, sans-serif;
+  font-family: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
   font-size: 1.125rem;
   line-height: 1.6;
   overflow-wrap: break-word;       /* long links wrap on phones instead of widening the page */
@@ -54,9 +54,11 @@ body {
 }
 
 h1, h2, h3, h4, .site-name, .project-title {
-  font-family: "Alegreya", Georgia, "Times New Roman", serif;
-  font-weight: 700;
+  font-family: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.02em;
   color: var(--ink);
+}
 }
 
 a { color: var(--sea); text-decoration-thickness: 1px; text-underline-offset: 0.15em; }
