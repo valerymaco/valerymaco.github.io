@@ -231,3 +231,41 @@ td { border-bottom: 1px solid var(--rule); padding: 0.6rem 0.75rem 0.6rem 0; ver
 
 .task { scroll-margin-top: 1rem; }
 .task + .task { border-top: 1px solid var(--rule); margin-top: 1rem; }
+
+/* ---------- Project page: opening image ---------- */
+.hero-image {
+  width: min(var(--wide), 100vw - 2.5rem);
+  margin: 0.5rem 0 2rem calc((100% - min(var(--wide), 100vw - 2.5rem)) / 2);
+}
+.hero-image img {
+  display: block;
+  width: 100%;
+  height: clamp(14rem, 38vw, 24rem);
+  object-fit: cover;              /* crops the image to a wide band */
+  object-position: center 45%;    /* move the crop up or down by changing the second number */
+  background: var(--rule);
+  border-radius: 3px 3px 0 0;
+}
+.stripes-band { height: 1.5rem; }
+.hero-image figcaption {
+  max-width: var(--measure);
+  margin: 0.7rem auto 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.credit { display: block; margin-top: 0.25rem; font-size: 0.85rem; }
+
+/* ---------- Project page: space kept for what is still to come ---------- */
+.placeholder {
+  border: 2px dashed var(--rule);
+  border-radius: 3px;
+  min-height: 16rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  font-style: italic;
+}
+.placeholder-text { min-height: 7rem; max-width: var(--measure); }
+.todo { color: var(--muted); font-style: italic; font-weight: 500; }
