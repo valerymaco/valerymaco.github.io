@@ -123,12 +123,6 @@
         </figcaption>
       </figure>
 
-      <!-- SPACE FOR A CHART: to add it, replace this <figure> with one like those above, and add its file to the list at the end -->
-      <figure class="chart">
-        <div class="placeholder">Chart to come</div>
-      </figure>
-    </section>
-
        <!-- ===================== 4. THE DENGUE ===================== -->
     <section aria-labelledby="dengue">
       <h2 id="dengue"><span class="step">4</span> A warm sea brings dengue </h2>
@@ -176,22 +170,21 @@
         </ul>
       </details>
     </section>
-    <!-- ===================== 4. CHILDREN (ENDES) ===================== -->
-    <section aria-labelledby="section4">
-      <h2 id="section4"><span class="step">4</span> <span class="todo">Title to come</span></h2>
-      <!-- Short introduction to come -->
+    <!-- ===================== 5. NUTRITION ===================== -->
+    <section aria-labelledby="nutrition">
+      <h2 id="nutrition"><span class="step">5</span> Do children eat worse after a bad harvest?</h2>
 
-      <!-- SPACE FOR A CHART -->
       <figure class="chart">
-        <div class="placeholder">Chart to come</div>
-      </figure>
-
-      <!-- SPACE FOR A CHART -->
-      <figure class="chart">
-        <div class="placeholder">Chart to come</div>
+        <div class="chart-panel"><div id="s5_endes_stunting"></div></div>
+        <figcaption>
+ Between 2015 and 2023, the northern coast recorded lower rates of stunted growth than the rest of Peru. Following the 2023 El Niño,
+          these rates increased in all four regions, even as they declined in the rest of the country. 
+          By 2025, the north stood 2.1 points above the rest of the country. 
+          The 2017 coastal El Niño event, which was shorter in duration, did not have a clear impact and destroyed a much smaller area of farmland (192,000 hectares, compared to 636,000 in 2023).
+          <span class="chart-links"><a href="https://github.com/valerymaco/valerymaco.github.io/tree/main/Complete%20data%20Portfolio">Data</a> <a href="https://github.com/valerymaco/valerymaco.github.io/blob/main/ENDES_anemia.ipynb">Code</a></span>
+        </figcaption>
       </figure>
     </section>
-
     <!-- ===================== CONCLUSIONS ===================== -->
     <section aria-labelledby="conclusions">
       <h2 id="conclusions">Conclusions</h2>
@@ -260,6 +253,7 @@
       "s4_dengue_years": "charts/s4_dengue_years.json",
       "s4_dengue_months": "charts/s4_dengue_months.json",
       "s4_dengue_map": "charts/s4_dengue_map.json",
+      "s5_endes_stunting": "charts/s5_endes_stunting.json",
     };
     const options = {renderer: "svg", actions: {export: true, source: false, compiled: false, editor: false}};
 
