@@ -129,19 +129,52 @@
       </figure>
     </section>
 
-    <!-- ===================== 4. THE FAST PATH: DENGUE ===================== -->
+       <!-- ===================== 4. THE DENGUE ===================== -->
     <section aria-labelledby="dengue">
-      <h2 id="dengue"><span class="step">4</span> The fast path: does a warm sea bring dengue?</h2>
+      <h2 id="dengue"><span class="step">4</span> A warm sea brings dengue </h2>
+
+      <figure class="chart">
+        <div class="chart-panel"><div id="s4_dengue_years"></div></div>
+        <figcaption>
+          The three worst dengue years since 2000, 2017, 2023 and 2024, all came with a warm sea off Peru, and 2026 is on
+          the same path.
+          <span class="chart-links"><a href="https://github.com/valerymaco/valerymaco.github.io/tree/main/Complete%20data%20Portfolio">Data</a> <a href="https://github.com/valerymaco/valerymaco.github.io/blob/main/Project_charts.ipynb">Code</a></span>
+        </figcaption>
+      </figure>
+
+      <figure class="chart">
+        <div class="chart-panel"><div id="s4_dengue_months"></div></div>
+        <figcaption>
+  Month after month, dengue fever on the north coast follows the pattern of sea temperatures. Dengue appears two to three months after the water warms up, roughly the time it takes for rainwater to become a breeding ground for mosquitoes.
+          <span class="chart-links"><a href="https://github.com/valerymaco/valerymaco.github.io/tree/main/Complete%20data%20Portfolio">Data</a> <a href="https://github.com/valerymaco/valerymaco.github.io/blob/main/Project_charts.ipynb">Code</a></span>
+        </figcaption>
+      </figure>
 
       <figure class="chart">
         <div class="chart-panel"><div id="s4_dengue_map"></div></div>
         <figcaption>
-          The three worst dengue years since 2000, 2017, 2023 and 2024, all came with a warm sea off Peru. In those
-          years the disease reaches the coast with 82% of cases in coastal departments, against 31% in other years.
-          2026 is rapidly following the same pattern, with 77% of cases on the coast so far.
+          In El Niño years, 82% of dengue cases were in coastal departments, against normal years with 31%. So far in 2026, 77%.
           <span class="chart-links"><a href="https://github.com/valerymaco/valerymaco.github.io/tree/main/Complete%20data%20Portfolio">Data</a> <a href="https://github.com/valerymaco/valerymaco.github.io/blob/main/Project_charts.ipynb">Code</a></span>
         </figcaption>
       </figure>
+
+      <aside class="callout">
+        <strong> Warning! Correlation is not causation.</strong> A warm ocean brings rain and heat, which promote mosquito breeding. 
+        But dengue also depends on the presence of standing water, mosquito control, and the type of virus circulating. 
+        The graphs show that dengue cases increase when the ocean is warm, but this does not necessarily mean that all cases are due to El Niño.
+      </aside>
+
+      <details class="notes">
+        <summary>Notes for replication</summary>
+        <ul>
+          <li>Each year: Spearman ρ = 0.43 (p = 0.03, 26 years) between dengue cases and the warmest month of the sea off
+            Peru in January–May (ICEN). 2026 is shown but not used in the calculation.</li>
+          <li>Month by month, northern coast: ρ = 0.26 in the same month, 0.31 one month later, 0.34 two and three months
+            later, 0.32 four months later.</li>
+          <li>Epidemiological weeks are turned into months by the middle day of each week. Cases are confirmed plus
+            probable, as reported. We treated them with caution because they are notified cases, not all infections.</li>
+        </ul>
+      </details>
     </section>
     <!-- ===================== 4. CHILDREN (ENDES) ===================== -->
     <section aria-labelledby="section4">
