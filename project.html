@@ -129,17 +129,20 @@
       </figure>
     </section>
 
-    <!-- ===================== 3. HOUSEHOLDS (ENAHO) ===================== -->
-    <section aria-labelledby="section3">
-      <h2 id="section3"><span class="step">3</span> <span class="todo">Title to come</span></h2>
-      <!-- Short introduction to come -->
+    <!-- ===================== 4. THE FAST PATH: DENGUE ===================== -->
+    <section aria-labelledby="dengue">
+      <h2 id="dengue"><span class="step">4</span> The fast path: does a warm sea bring dengue?</h2>
 
-      <!-- SPACE FOR A CHART -->
       <figure class="chart">
-        <div class="placeholder">Chart to come</div>
+        <div class="chart-panel"><div id="s4_dengue_map"></div></div>
+        <figcaption>
+          The three worst dengue years since 2000, 2017, 2023 and 2024, all came with a warm sea off Peru. In those
+          years the disease reaches the coast with 82% of cases in coastal departments, against 31% in other years.
+          2026 is rapidly following the same pattern, with 77% of cases on the coast so far.
+          <span class="chart-links"><a href="https://github.com/valerymaco/valerymaco.github.io/tree/main/Complete%20data%20Portfolio">Data</a> <a href="https://github.com/valerymaco/valerymaco.github.io/blob/main/Project_charts.ipynb">Code</a></span>
+        </figcaption>
       </figure>
     </section>
-
     <!-- ===================== 4. CHILDREN (ENDES) ===================== -->
     <section aria-labelledby="section4">
       <h2 id="section4"><span class="step">4</span> <span class="todo">Title to come</span></h2>
@@ -221,8 +224,8 @@
       "s1_hazards_el_nino": "charts/s1_hazards_el_nino.json",
       "s1_el_nino_scatter": "charts/s1_el_nino_scatter.json",
       "s2_icen_growth": "charts/s2_icen_growth.json",
+      "s4_dengue_map": "charts/s4_dengue_map.json",
     };
-
     const options = {renderer: "svg", actions: {export: true, source: false, compiled: false, editor: false}};
 
     for (const [id, file] of Object.entries(charts)) {
