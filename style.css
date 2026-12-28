@@ -271,3 +271,17 @@ td { border-bottom: 1px solid var(--rule); padding: 0.6rem 0.75rem 0.6rem 0; ver
 }
 .placeholder-text { min-height: 7rem; max-width: var(--measure); }
 .todo { color: var(--muted); font-style: italic; font-weight: 500; }
+
+/* ---------- 'Correlation, not causation' box and replication notes ---------- */
+.callout {
+  max-width: var(--measure);
+  margin: 1.5rem 0;
+  padding: 0.9rem 1.1rem;
+  border-left: 4px solid #d7263d;
+  background: var(--surface);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+details.notes { max-width: var(--measure); margin: 0 0 2rem; font-size: 0.95rem; }
+details.notes summary { cursor: pointer; font-weight: 600; color: var(--sea); }
+details.notes ul { margin-top: 0.6rem; }
