@@ -154,13 +154,12 @@ figure.chart {
   margin: 1.75rem 0 2.5rem calc((100% - min(var(--wide), 100vw - 2.5rem)) / 2);
 }
 .chart-panel {
-  background: var(--chart-bg);
-  color: var(--chart-ink);
-  border: 1px solid var(--rule);
-  border-radius: 3px;
-  padding: 1.25rem;
-  overflow-x: auto;          /* on a phone, wide charts scroll inside their panel */
-  text-align: center;        /* centres charts that are narrower than the panel */
+    background: #ffffff;
+    border: none;
+    border-radius: 0;
+    padding: 1rem 0;
+    overflow-x: auto;
+    text-align: center;
 }
 .chart-panel .vega-embed { text-align: left; }
 figure.chart figcaption {
