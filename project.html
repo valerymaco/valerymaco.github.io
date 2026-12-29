@@ -14,7 +14,7 @@
   <!-- The look of the page: the same file is used by index.html -->
   <link rel="stylesheet" href="style.css">
 
-  <!-- Vega-Lite: the same versions as in class -->
+  <!-- Vega-Lite -->
   <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
   <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
   <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
@@ -65,118 +65,125 @@
         The Ministry of Health (MINSA) monitors dengue cases, and the National Institute of Statistics (INEI) is responsible for data on child nutrition. 
         This project combines these data to study the impact of El Niño on the ocean, crop yields, and health, including the rise in dengue cases and malnutrition.</p>
     </section>
-    <!-- ===================== 1. THE SEA ===================== -->
+      <!-- ===================== 1. THE SEA ===================== -->
     <section aria-labelledby="sea">
       <h2 id="sea"><span class="step">1</span> Why does Peru live El Niño differently?</h2>
+      <p>El Niño does not warm the whole Pacific in the same way. Most events start in the central Pacific, but sometimes the
+        sea right off Peru warms far more on its own: a coastal El Niño. That matters, because warm water next to the coast is
+        what brings heavy rain to the north. In 2017 only the sea off Peru crossed into El Niño; in 2026 both are warm, but the
+        coast far more, about +5 °C against +2.7 °C.</p>
 
       <figure class="chart">
         <div class="chart-panel"><div id="s1_two_seas"></div></div>
         <figcaption>
-          El Niño does not always affect the Pacific in the same way. 
-          Most events involve warming in the central Pacific, but sometimes the waters off Peru warm up much more than usual without a similar increase in the central Pacific. This is known as coastal El Niño.
-          The difference matters because coastal El Niño can bring heavy rainfall to northern Peru. In 2017 only the sea off Peru crossed into El Niño, while the central Pacific stayed near normal.
-          In 2026 both are warm, but the sea off Peru far more: about +5 °C against +2.7 °C.
           <span class="chart-links"><a href="https://github.com/valerymaco/valerymaco.github.io/tree/main/Complete%20data%20Portfolio">Data</a> <a href="https://github.com/valerymaco/valerymaco.github.io/blob/main/Project_charts.ipynb">Code</a></span>
         </figcaption>
       </figure>
     </section>
+
     <!-- ===================== 2. THE SHOCK ===================== -->
     <section aria-labelledby="shock">
       <h2 id="shock"><span class="step">2</span> The shock: how much farmland do disasters hit?</h2>
-      <p>INDECI records the hectares of crops lost or affected in every emergency. Raw hectares mostly show which regions farm the
-        most, so the map divides them by each region's harvested area that year, from MIDAGRI.</p>
+      <p>INDECI records the hectares of crops lost or affected in every emergency. Raw hectares mostly show which regions farm
+        the most, so the map divides them by each region's harvested area. On the northern coast, damage came only with
+        El Niño: Lambayeque and Tumbes lost or damaged under 1% of their farmland in 2022 and early 2024, but a fifth or more
+        in January–June 2023. In the La Niña year of 2022, frost and drought hit the southern Andes instead.</p>
 
       <figure class="chart">
         <div class="chart-panel"><div id="s1_crop_damage_map"></div></div>
         <figcaption>
-          On the northern coast, damage came only with El Niño: Lambayeque and Tumbes had under 1% of their farmland lost or
-          damaged in 2022 and early 2024, but a fifth or more in January–June 2023. In the La Niña year of 2022, frost and
-          drought hit the southern Andes instead.
           <span class="chart-links"><a href="https://github.com/valerymaco/valerymaco.github.io/tree/main/Complete%20data%20Portfolio">Data</a> <a href="https://github.com/valerymaco/valerymaco.github.io/blob/main/Project_charts.ipynb">Code</a></span>
         </figcaption>
       </figure>
+
+      <p>Across the country, the two worst years since 2015, 2016 and 2023, both came with a coastal El Niño, though the
+        damage differs: floods and landslides peaked in 2017 and 2023, drought in 2016 and 2023.</p>
 
       <figure class="chart">
         <div class="chart-panel"><div id="s1_hazards_el_nino"></div></div>
         <figcaption>
-          The two worst years since 2015, 2016 and 2023, both came with a coastal El Niño. The damage differs: floods and
-          landslides peaked in 2017 and 2023, drought in 2016 and 2023.
           <span class="chart-links"><a href="https://github.com/valerymaco/valerymaco.github.io/tree/main/Complete%20data%20Portfolio">Data</a> <a href="https://github.com/valerymaco/valerymaco.github.io/blob/main/Project_charts.ipynb">Code</a></span>
         </figcaption>
       </figure>
+    </section>
 
     <!-- ===================== 3. THE HARVEST ===================== -->
     <section aria-labelledby="harvest">
       <h2 id="harvest"><span class="step">3</span> The harvest: does the damage show up in production?</h2>
-      <!-- Short introduction to come -->
+      <p>Lost hectares are not yet lost food. But since 1950, no year with a strong coastal El Niño (ICEN of 1.7 °C or more)
+        has seen farm output grow more than 4.4%, against up to 13.3% in other years. Fishing shows the same pattern: 17.6%
+        at most, against 61.3%.</p>
 
       <figure class="chart">
         <div class="chart-panel"><div id="s2_icen_growth"></div></div>
         <figcaption>
-          Since 1950, no year with a strong coastal El Niño (ICEN of 1.7 °C or more) has seen farm output grow more than
-          4.4%, against up to 13.3% in other years. Fishing shows the same pattern: 17.6% at most, against 61.3%.
           <span class="chart-links"><a href="https://github.com/valerymaco/valerymaco.github.io/tree/main/Complete%20data%20Portfolio">Data</a> <a href="https://github.com/valerymaco/valerymaco.github.io/blob/main/Project_charts.ipynb">Code</a></span>
         </figcaption>
       </figure>
+    </section>
 
-       <!-- ===================== 4. THE DENGUE ===================== -->
+    <!-- ===================== 4. DENGUE ===================== -->
     <section aria-labelledby="dengue">
-      <h2 id="dengue"><span class="step">4</span> A warm sea brings dengue </h2>
+      <h2 id="dengue"><span class="step">4</span> A warm sea brings dengue</h2>
+      <p>El Niño reaches people's health by two paths. The fast one is dengue. The three worst dengue years since 2000, 2017,
+        2023 and 2024, all came with a warm sea off Peru, and 2026 is on the same path.</p>
 
       <figure class="chart">
         <div class="chart-panel"><div id="s4_dengue_years"></div></div>
         <figcaption>
-          The three worst dengue years since 2000, 2017, 2023 and 2024, all came with a warm sea off Peru, and 2026 is on
-          the same path.
           <span class="chart-links"><a href="https://github.com/valerymaco/valerymaco.github.io/tree/main/Complete%20data%20Portfolio">Data</a> <a href="https://github.com/valerymaco/valerymaco.github.io/blob/main/Project_charts.ipynb">Code</a></span>
         </figcaption>
       </figure>
+
+      <p>Month by month, dengue on the northern coast follows the sea: cases climb two to three months after the water warms,
+        roughly the time it takes rain to become mosquito breeding sites.</p>
 
       <figure class="chart">
         <div class="chart-panel"><div id="s4_dengue_months"></div></div>
         <figcaption>
-  Month after month, dengue fever on the north coast follows the pattern of sea temperatures. Dengue appears two to three months after the water warms up, roughly the time it takes for rainwater to become a breeding ground for mosquitoes.
           <span class="chart-links"><a href="https://github.com/valerymaco/valerymaco.github.io/tree/main/Complete%20data%20Portfolio">Data</a> <a href="https://github.com/valerymaco/valerymaco.github.io/blob/main/Project_charts.ipynb">Code</a></span>
         </figcaption>
       </figure>
 
+      <p>And with El Niño, dengue moves to the coast: in El Niño years 82% of cases were in coastal departments, against 31%
+        in other years. So far in 2026, 77%.</p>
+
       <figure class="chart">
         <div class="chart-panel"><div id="s4_dengue_map"></div></div>
         <figcaption>
-          In El Niño years, 82% of dengue cases were in coastal departments, against normal years with 31%. So far in 2026, 77%.
           <span class="chart-links"><a href="https://github.com/valerymaco/valerymaco.github.io/tree/main/Complete%20data%20Portfolio">Data</a> <a href="https://github.com/valerymaco/valerymaco.github.io/blob/main/Project_charts.ipynb">Code</a></span>
         </figcaption>
       </figure>
 
       <aside class="callout">
-        <strong> Warning! Correlation is not causation.</strong> A warm ocean brings rain and heat, which promote mosquito breeding. 
-        But dengue also depends on the presence of standing water, mosquito control, and the type of virus circulating. 
-        The graphs show that dengue cases increase when the ocean is warm, but this does not necessarily mean that all cases are due to El Niño.
+        <strong>Correlation is not causation.</strong> A warm sea brings rain and heat, which help the mosquito breed. But
+        dengue also depends on stored water, mosquito control and which virus is circulating. These charts show that dengue
+        rises with a warm sea, not that every case came from El Niño.
       </aside>
 
       <details class="notes">
         <summary>Notes for replication</summary>
         <ul>
-          <li>Each year: Spearman ρ = 0.43 (p = 0.03, 26 years) between dengue cases and the warmest month of the sea off
-            Peru in January–May (ICEN). 2026 is shown but not used in the calculation.</li>
-          <li>Month by month, northern coast: ρ = 0.26 in the same month, 0.31 one month later, 0.34 two and three months
-            later, 0.32 four months later.</li>
+          <li>Each year: Spearman ρ = 0.41 (26 years) between dengue cases and the warmest month of the sea off Peru in
+            January–May (ICEN). 2026 is shown but not used in the calculation.</li>
+          <li>Month by month, northern coast: the link is strongest two and three months after the sea warms.</li>
           <li>Epidemiological weeks are turned into months by the middle day of each week. Cases are confirmed plus
-            probable, as reported. We treated them with caution because they are notified cases, not all infections.</li>
+            probable, as reported: notified cases, not all infections.</li>
         </ul>
       </details>
     </section>
+
     <!-- ===================== 5. NUTRITION ===================== -->
     <section aria-labelledby="nutrition">
       <h2 id="nutrition"><span class="step">5</span> Do children eat worse after a bad harvest?</h2>
+      <p>The slow path runs through the harvest. From 2015 to 2023 the northern coast always had less stunting than the rest
+        of Peru. After the 2023 El Niño it rose in all four regions while it kept falling elsewhere, and by 2025 the north
+        stood 2.1 points above the rest. The shorter 2017 coastal El Niño left no clear mark; it also destroyed far less
+        farmland: 192,000 hectares, against 636,000 in 2023.</p>
 
       <figure class="chart">
         <div class="chart-panel"><div id="s5_endes_stunting"></div></div>
         <figcaption>
- Between 2015 and 2023, the northern coast recorded lower rates of stunted growth than the rest of Peru. Following the 2023 El Niño,
-          these rates increased in all four regions, even as they declined in the rest of the country. 
-          By 2025, the north stood 2.1 points above the rest of the country. 
-          The 2017 coastal El Niño event, which was shorter in duration, did not have a clear impact and destroyed a much smaller area of farmland (192,000 hectares, compared to 636,000 in 2023).
           <span class="chart-links"><a href="https://github.com/valerymaco/valerymaco.github.io/tree/main/Complete%20data%20Portfolio">Data</a> <a href="https://github.com/valerymaco/valerymaco.github.io/blob/main/ENDES_anemia.ipynb">Code</a></span>
         </figcaption>
       </figure>
