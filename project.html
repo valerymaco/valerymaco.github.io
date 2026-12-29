@@ -35,24 +35,23 @@
 
   <main id="content">
 
-    <!-- ===================== OPENING: PHOTO, STRIPES AND TITLE ===================== -->
-    <figure class="hero-image">
-      <img src="piura_flood.jpeg"
-           alt="[A flooded neighbourhood in Piura, northern Peru, in November 2026, after 12 hours of heavy rainfall. Photograph: Jose Manuel De la Cruz Rodriguez/Anadolu/Getty Images]">
-      <div class="stripes stripes-band" role="img"
-           aria-label="Yearly sea temperature off Peru's coast, 1950 to 2025: red years are warmer than normal, blue years colder. The darkest red stripes are 1983, 1997 and 2023."></div>
-      <figcaption>
-        A flooded neighbourhood in Piura, northern Peru, in November 2026, after 12 hours of heavy rainfall. Below the image, the sea off
-        Peru's coast since 1950: each stripe is a year, red warmer than normal and blue colder.
-        <span class="credit">Photo: Jose Manuel De la Cruz Rodriguez/Anadolu/Getty Images. Stripes: IGP, ICEN.</span>
-      </figcaption>
-    </figure>
-
-    <h1>When disasters hit Peru's farms</h1>
-    <p class="dek">Floods, frost and drought destroy crops in Peru every year, and El Niño makes some years far worse.
-      This project follows the chain from the field to children's health.</p>
-    <p class="byline">Valery Maco, final project for PP434 Automated Data Visualisation for Policymaking</p>
-
+     <!-- ===================== OPENING: FULL-SCREEN PHOTO WITH THE TITLE ON TOP ===================== -->
+    <section class="hero-full" aria-labelledby="page-title">
+      <img class="hero-full__img" src="piura_flood.jpeg"
+           alt="A flooded neighbourhood in Piura, northern Peru, in November 2026, after 12 hours of heavy rain.">
+      <div class="hero-full__text">
+        <p class="hero-full__kicker">PP434 · Final project</p>
+        <h1 id="page-title">When disasters hit Peru's farms</h1>
+        <p class="hero-full__dek">Floods, frost and drought destroy crops in Peru every year, and El Niño makes some years far worse.
+          This project follows the chain from the field to children's health.</p>
+        <p class="hero-full__byline">Valery Maco</p>
+      </div>
+      <p class="hero-full__credit">Photo: Jose Manuel De la Cruz Rodriguez/Anadolu/Getty Images</p>
+      <div class="stripes hero-full__stripes" role="img"
+           aria-label="Yearly sea temperature off Peru's coast, from 1950 to 2025. Red years are warmer than normal, blue years colder. The darkest red stripes are 1983, 1997 and 2023."></div>
+    </section>
+    <p class="hero-note">Piura, November 2026. The band under the photo is the sea off Peru's coast since 1950: each stripe
+      is a year, red warmer than normal and blue colder (IGP, ICEN).</p>
     <!-- ===================== CONTEXT ===================== -->
     <section aria-labelledby="context">
       <h2 id="context">Context</h2>
