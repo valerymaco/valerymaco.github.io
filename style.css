@@ -946,3 +946,26 @@ header.site.over-cover nav a[aria-current="page"] { border-bottom-color: #fff; }
 .cover__by { font-size: 0.85rem; }
 .cover__credit { font-style: normal; }
 @media (max-width: 640px) { .cover { height: 72vh; } .cover__inner { padding: 0 1.25rem 2.6rem; } }
+/* ---------- Typeface: Raleway everywhere ---------- */
+body,
+h1, h2, h3, h4,
+.site-name,
+.project-title,
+.cover h1,
+.vega-bindings {
+  font-family: "Raleway", "Helvetica Neue", Arial, sans-serif;
+  font-variant-numeric: lining-nums;             /* Raleway's default numbers dip below the line: use full-height ones */
+}
+h1, h2, h3, h4 { font-weight: 700; letter-spacing: -0.01em; }
+.cover h1 { font-weight: 800; letter-spacing: -0.015em; }
+
+/* ---------- Headline numbers inside the text ---------- */
+.numbers { font-size: 1.15rem; line-height: 1.8; }
+.num {
+  color: #d7263d;
+  font-size: 1.35em;
+  font-weight: 800;
+  font-variant-numeric: lining-nums tabular-nums;
+  white-space: nowrap;                              /* never break '8,536 hectares' across two lines */
+}
+.num--health { color: var(--sea); }
