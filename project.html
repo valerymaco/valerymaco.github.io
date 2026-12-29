@@ -6,10 +6,10 @@
   <title>When disasters hit Peru's farms | Valery Maco</title>
   <meta name="description" content="A data science project on disasters, El Niño, crop losses and child nutrition in Peru.">
 
-  <!-- Fonts: Geist (headings) and Geist Sans (text) -->
+  <!-- Font: Raleway (headings and text) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   
   <!-- The look of the page: the same file is used by index.html -->
   <link rel="stylesheet" href="style.css">
@@ -25,7 +25,7 @@
   <div class="stripes stripes-top" aria-hidden="true"></div>
 
   <a class="skip" href="#content">Skip to content</a>
-  <header class="site">
+  <header class="site over-cover">
     <a class="site-name" href="index.html">Valery Maco</a>
     <nav aria-label="Main">
       <a href="index.html">Portfolio</a>
@@ -35,28 +35,38 @@
 
   <main id="content">
 
-     <!-- ===================== OPENING: FULL-SCREEN PHOTO WITH THE TITLE ON TOP ===================== -->
-    <section class="hero-full" aria-labelledby="page-title">
-      <img class="hero-full__img" src="piura_flood.jpeg"
+       <!-- ===================== COVER: FULL-SCREEN PHOTO WITH THE TITLE ON TOP ===================== -->
+    <section class="cover" aria-labelledby="page-title">
+      <img class="cover__img" src="piura_flood.jpeg"
            alt="A flooded neighbourhood in Piura, northern Peru, in November 2026, after 12 hours of heavy rain.">
-      <div class="hero-full__text">
-        <p class="hero-full__kicker">PP434 · Final project</p>
+      <div class="cover__inner">
+        <p class="cover__pill">Data visualisation project · LSE · 2026</p>
         <h1 id="page-title">When disasters hit Peru's farms</h1>
-        <p class="hero-full__dek">Floods, frost and drought destroy crops in Peru every year, and El Niño makes some years far worse.
-          This project follows the chain from the field to children's health.</p>
-        <p class="hero-full__byline">Valery Maco</p>
+        <p class="cover__sub">Following El Niño from a warm sea to flooded fields, dengue and children's health in northern Peru</p>
+        <p class="cover__by">Valery Maco · PP434 Automated Data Visualisation for Policymaking</p>
       </div>
-      <p class="hero-full__credit">Photo: Jose Manuel De la Cruz Rodriguez/Anadolu/Getty Images</p>
-      <div class="stripes hero-full__stripes" role="img"
-           aria-label="Yearly sea temperature off Peru's coast, from 1950 to 2025. Red years are warmer than normal, blue years colder. The darkest red stripes are 1983, 1997 and 2023."></div>
+      <a class="cover__down" href="#intro" aria-label="Scroll to the story">&#8595;</a>
+      <p class="cover__credit">Piura, November 2026. Photo: Jose Manuel De la Cruz Rodriguez/Anadolu/Getty Images</p>
+      <div class="stripes cover__stripes" role="img"
+           aria-label="Yearly sea temperature off Peru's coast, 1950 to 2025: red years are warmer than normal, blue years colder. The darkest red stripes are 1983, 1997 and 2023."></div>
     </section>
-    <p class="hero-note">Piura, November 2026. The band under the photo is the sea off Peru's coast since 1950: each stripe
-      is a year, red warmer than normal and blue colder (IGP, ICEN).</p>
-    <!-- ===================== CONTEXT ===================== -->
-    <section aria-labelledby="context">
-      <h2 id="context">Context</h2>
-      <p>In December 2026, Piura was flooded twice in 10 days. Between August and November, the rain destroyed 8,536 hectares of crops in the region, and in parts of Piura and Sullana, nearly 100% of the rice crops that were nearing harvest were lost. The heat and rains also brought dengue. By mid-November, Peru had recorded 136,679 cases of dengue, 194 deaths, and 40 of those were children under the age of 11. Meanwhile, Peruvian families are bracing for the impact on their harvests. This project aims to highlight both of these impacts.</p>
 
+    <!-- ===================== INTRODUCTION ===================== -->
+    <section aria-labelledby="intro">
+      <p class="section-label">Introduction</p>
+      <h2 id="intro">Pregunta</h2>
+      <p>In late 2026, Piura flooded twice in ten days. Between August and November, rain destroyed
+        <a href="https://walac.pe/el-nino-genera-perdidas-agricolas-por-mas-de-s-125-millones-en-piura/">8,536 hectares of crops</a> in the region,
+        and in parts of Piura and Sullana almost all the rice close to harvest was lost. The heat and the water also brought dengue:
+        by mid-November, <a href="https://www.swissinfo.ch/spa/per%C3%BA-registra-194-muertes-por-dengue-y-los-casos-suben-a-136.679,-un-281-%25-respecto-a-2025/92503634">40 children under 11</a> had died of it.</p>
+      <p>The 2026 El Niño so far, in three numbers:</p>
+      <div class="figs" aria-label="Headline figures">
+        <div class="fig"><div class="fig__big">+5 °C</div><div class="fig__label">how much warmer than normal the sea off Peru was at the end of 2026 (IGP)</div></div>
+        <div class="fig"><div class="fig__big">8,536 ha</div><div class="fig__label">of crops destroyed by rain in Piura, August to November 2026</div></div>
+        <div class="fig fig--health"><div class="fig__big">200,078</div><div class="fig__label">dengue cases in Peru in 2026, to 28 December (CDC-MINSA)</div></div>
+      </div>
+      <p>This project follows El Niño step by step: the <b>sea</b>, the <b>farms</b>, the <b>harvest</b>, and two paths to
+        children: a fast one, <b>dengue</b>, and a slow one, <b>nutrition</b>.</p>
     </section>
     <!-- ===================== 1. THE SEA ===================== -->
     <section aria-labelledby="sea">
