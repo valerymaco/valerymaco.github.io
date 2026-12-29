@@ -738,3 +738,86 @@ main { padding-bottom: 4.5rem; }                 /* room so the bar never covers
   font-size: 1.05rem;
   font-style: italic;
 }
+/* ---------- Opening: full-screen photo with the title on top ---------- */
+body { overflow-x: clip; }                 /* the edge-to-edge photo never makes the page scroll sideways */
+.hero-full {
+  position: relative;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);          /* break out of the reading column, edge to edge */
+  height: 86vh;
+  min-height: 460px;
+  max-height: 900px;
+  overflow: hidden;
+  color: #fff;
+}
+.hero-full__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;                       /* fill the space, cropping the edges if needed */
+  object-position: center 40%;
+}
+.hero-full::after {                        /* dark fade at the bottom so the white title can be read */
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.05) 30%, rgba(0, 0, 0, 0.78) 100%);
+}
+.hero-full__text {
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  right: 0;
+  bottom: 3.2rem;
+  max-width: var(--wide);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+.hero-full__text h1 {
+  color: #fff;
+  max-width: 14ch;
+  margin: 0 0 0.8rem;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+.hero-full__kicker {
+  margin: 0 0 0.6rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+.hero-full__dek {
+  max-width: 36rem;
+  margin: 0 0 0.8rem;
+  font-size: 1.2rem;
+  line-height: 1.5;
+}
+.hero-full__byline { margin: 0; font-size: 0.9rem; opacity: 0.85; }
+.hero-full__credit {
+  position: absolute;
+  z-index: 1;
+  right: 1rem;
+  bottom: 1.1rem;
+  margin: 0;
+  font-size: 0.72rem;
+  opacity: 0.8;
+}
+.hero-full__stripes {                      /* the El Niño stripes along the bottom edge of the photo */
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 10px;
+}
+.hero-note {
+  margin: 0.8rem 0 2.5rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+@media (max-width: 720px) {
+  .hero-full { height: 78vh; }
+  .hero-full__dek { font-size: 1.05rem; }
+  .hero-full__credit { left: 1.25rem; right: auto; }
+}
