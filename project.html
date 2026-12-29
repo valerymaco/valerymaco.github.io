@@ -51,7 +51,7 @@
     <h1>When disasters hit Peru's farms</h1>
     <p class="dek">Floods, frost and drought destroy crops in Peru every year, and El Niño makes some years far worse.
       This project follows the chain from the field to children's health.</p>
-    <p class="byline">Valery Maco, final project for PP434 Automated Data Visualisation for Policymaking, December 2026</p>
+    <p class="byline">Valery Maco, final project for PP434 Automated Data Visualisation for Policymaking</p>
 
     <!-- ===================== CONTEXT ===================== -->
     <section aria-labelledby="context">
@@ -223,7 +223,18 @@
     </section>
 
   </main>
-
+  <!-- A bar at the bottom with the steps of the story: shows where the reader is and lets them jump.
+       It appears once the reader reaches section 1. -->
+  <nav class="story-nav" aria-label="Steps of the story">
+    <ol>
+      <li><a href="#sea"><span class="story-nav__num">1</span><span class="story-nav__label">The sea</span></a></li>
+      <li><a href="#shock"><span class="story-nav__num">2</span><span class="story-nav__label">The farms</span></a></li>
+      <li><a href="#harvest"><span class="story-nav__num">3</span><span class="story-nav__label">The harvest</span></a></li>
+      <li><a href="#dengue"><span class="story-nav__num">4</span><span class="story-nav__label">Dengue</span></a></li>
+      <li><a href="#nutrition"><span class="story-nav__num">5</span><span class="story-nav__label">Nutrition</span></a></li>
+      <li><a href="#conclusions"><span class="story-nav__num">✓</span><span class="story-nav__label">Conclusions</span></a></li>
+    </ol>
+  </nav>
   <footer class="site">
     <p>Valery Maco, 2026. Code and data on <a href="https://github.com/valerymaco/valerymaco.github.io">GitHub</a>.</p>
   </footer>
@@ -233,6 +244,7 @@
 
   <!-- Embeds every chart with one loop: the key is the id of the <div>, the value is the chart file.
        To add a chart: put its <figure> in the page and add one line here. -->
+      
   <script>
     const charts = {
       "s1_two_seas": "charts/s1_two_seas.json",
@@ -253,6 +265,33 @@
           '<p class="chart-missing">This chart did not load. Check that this file exists: <code>' + file + '</code></p>';
       });
     }
+        // ---------- The story bar at the bottom ----------
+    const storyNav = document.querySelector(".story-nav");
+    const storyLinks = storyNav.querySelectorAll("a");
+
+    // Highlight the step whose section crosses the middle of the screen
+    function markCurrent(id) {
+      storyLinks.forEach(link => {
+        if (link.getAttribute("href") === "#" + id) link.setAttribute("aria-current", "true");
+        else link.removeAttribute("aria-current");
+      });
+    }
+    const watcher = new IntersectionObserver(entries => {
+      entries.forEach(entry => { if (entry.isIntersecting) markCurrent(entry.target.dataset.step); });
+    }, { rootMargin: "-45% 0px -45% 0px" });
+    storyLinks.forEach(link => {
+      const id = link.getAttribute("href").slice(1);
+      const section = document.getElementById(id)?.closest("section");
+      if (section) { section.dataset.step = id; watcher.observe(section); }
+    });
+
+    // Show the bar only after the opening (photo, title and context)
+    const firstStep = document.getElementById("sea");
+    function toggleBar() {
+      storyNav.classList.toggle("is-visible", firstStep.getBoundingClientRect().top < window.innerHeight * 0.7);
+    }
+    window.addEventListener("scroll", toggleBar, { passive: true });
+    toggleBar();
   </script>
 </body>
 </html>
