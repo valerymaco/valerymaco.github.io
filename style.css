@@ -981,37 +981,16 @@ figure.chart {
   width: min(var(--wide), calc(100vw - 2.5rem));
   margin: 3rem 0 3rem calc((100% - min(var(--wide), 100vw - 2.5rem)) / 2);
   padding: 2.2rem clamp(1.1rem, 4vw, 3rem) 0.8rem;
-  background: color-mix(in srgb, var(--accent) 5%, var(--surface));      /* a faint tint of each step's colour */
-  border: 1px solid color-mix(in srgb, var(--accent) 22%, var(--rule));
+  background: var(--surface);                       /* plain colour first: works in every browser */
+  border: 1px solid var(--rule);
+  border-top: 4px solid var(--accent);              /* a line in each step's colour, always visible */
   border-radius: 14px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
 }
-.topic > h2,
-.topic > p,
-.topic > .callout,
-.topic > details { max-width: var(--measure); margin-left: auto; margin-right: auto; }   /* text in a centred column */
-.topic > .topic-label + h2 { margin-top: 0.2rem; }                       /* the label sits right on top of the title */
-.topic h2 .step { display: none; }                                       /* the label already says 'Step 1' */
-.topic figure.chart { width: 100%; margin: 1.6rem 0 2.2rem; }            /* charts use the whole box */
-.topic .chart-panel { border-radius: 8px; }
-.topic-label {
-  max-width: var(--measure);
-  margin: 0 auto 0.4rem;
-  color: var(--accent);
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+@supports (background: color-mix(in srgb, red 50%, blue)) {    /* newer browsers also get a faint tint */
+  .topic {
+    background: color-mix(in srgb, var(--accent) 7%, var(--surface));
+    border-color: color-mix(in srgb, var(--accent) 30%, var(--rule));
+    border-top-color: var(--accent);
+  }
 }
-.topic--sea       { --accent: #1f5f7a; }
-.topic--farms     { --accent: #8a6a1c; }
-.topic--harvest   { --accent: #b35806; }
-.topic--dengue    { --accent: #c8102e; }
-.topic--nutrition { --accent: #2a7f62; }
-@media (prefers-color-scheme: dark) {                                   /* lighter colours on a dark page */
-  :root:not([data-theme="light"]) .topic--sea { --accent: #7fb6cf; }
-  :root:not([data-theme="light"]) .topic--farms { --accent: #d6b55e; }
-  :root:not([data-theme="light"]) .topic--harvest { --accent: #f0a066; }
-  :root:not([data-theme="light"]) .topic--dengue { --accent: #f2788a; }
-  :root:not([data-theme="light"]) .topic--nutrition { --accent: #6cc6a2; }
-}
-@media (max-width: 640px) { .topic { border-radius: 10px; padding-top: 1.6rem; } }
