@@ -1,18 +1,27 @@
-/* Valery Maco one style for index.html and project.html */
 
-/* ---------- Colours and sizes, in one place ---------- */
+/* =====================================================
+   VALERY MACO — PERSONAL WEBSITE & DATA PROJECT
+   ===================================================== */
+
+
+/* ---------- 1. Colours and sizes ---------- */
+
 :root {
-  --ink: #1d2a33;          /* text */
-  --muted: #5a6a74;        /* secondary text */
-  --paper: #f3f6f7;        /* page background */
-  --surface: #ffffff;      /* boxes, such as the link to the project */
-  --rule: #d3dde2;         /* thin lines */
-  --sea: #1f5f7a;          /* links and section numbers: the cold Humboldt sea */
+  --ink: #1d2a33;
+  --muted: #64727a;
+  --paper: #f7f8f8;
+  --surface: #ffffff;
+  --rule: #dce2e5;
+
+  --sea: #1f5f7a;
   --sea-strong: #174a60;
-  --chart-bg: #ffffff;     /* charts are designed on white, so they stay white in dark mode */
+
+  --chart-bg: #ffffff;
   --chart-ink: #1d2a33;
-  --measure: 40rem;        /* reading width of the text */
-  --wide: 58rem;           /* charts can be wider than the text */
+
+  --measure: 42rem;
+  --wide: 64rem;
+
   color-scheme: light;
 }
 
@@ -28,6 +37,7 @@
     color-scheme: dark;
   }
 }
+
 :root[data-theme="dark"] {
   --ink: #e3eaee;
   --muted: #9fb1bb;
@@ -39,31 +49,54 @@
   color-scheme: dark;
 }
 
-/* ---------- Base ---------- */
-*, *::before, *::after { box-sizing: border-box; }
+
+/* ---------- 2. Base ---------- */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
-  font-size: 1.125rem;
-  line-height: 1.6;
-  overflow-wrap: break-word;       /* long links wrap on phones instead of widening the page */
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  overflow-wrap: break-word;
   -webkit-text-size-adjust: 100%;
 }
 
-h1, h2, h3, h4, .site-name, .project-title {
-  font-family: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+/* Editorial serif headings */
+
+h1, h2, h3, h4,
+.site-name,
+.project-title {
+  font-family: Georgia, "Times New Roman", serif;
   font-weight: 600;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.025em;
   color: var(--ink);
 }
+
+a {
+  color: var(--sea);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
 }
 
-a { color: var(--sea); text-decoration-thickness: 1px; text-underline-offset: 0.15em; }
-a:hover { color: var(--sea-strong); text-decoration-thickness: 2px; }
-:focus-visible { outline: 3px solid var(--sea); outline-offset: 2px; }
+a:hover {
+  color: var(--sea-strong);
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--sea);
+  outline-offset: 3px;
+}
 
 code {
   font-size: 0.88em;
@@ -71,155 +104,369 @@ code {
   padding: 0.05em 0.3em;
   border-radius: 2px;
 }
-.break { word-break: break-all; }
 
-.skip { position: absolute; left: -999px; }
-.skip:focus { left: 1rem; top: 1rem; z-index: 10; background: var(--chart-bg); color: var(--chart-ink); padding: 0.5rem 1rem; }
+.break {
+  word-break: break-all;
+}
 
-/* ---------- The stripes: sea temperature off Peru, one stripe per year (drawn by stripes.js) ---------- */
-.stripes { display: block; width: 100%; }
-.stripes svg { display: block; width: 100%; height: 100%; }
-.stripes-top { height: 6px; }
-.stripes-small { height: 3rem; }
+.skip {
+  position: absolute;
+  left: -999px;
+}
+
+.skip:focus {
+  left: 1rem;
+  top: 1rem;
+  z-index: 10;
+  background: var(--chart-bg);
+  color: var(--chart-ink);
+  padding: 0.5rem 1rem;
+}
+
+
+/* ---------- 3. Temperature stripes ---------- */
+
+.stripes {
+  display: block;
+  width: 100%;
+}
+
+.stripes svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.stripes-top {
+  height: 6px;
+}
+
+.stripes-small {
+  height: 3rem;
+}
+
 .stripes-hero {
   height: 5.5rem;
-  width: min(var(--wide), 100vw - 2.5rem);
-  margin: 0.75rem 0 0 calc((100% - min(var(--wide), 100vw - 2.5rem)) / 2);
+  width: min(var(--wide), calc(100vw - 2.5rem));
+  margin: 0.75rem auto 0;
 }
-.stripes-note { font-size: 0.9rem; color: var(--muted); margin: 0.6rem 0 2.5rem; }
 
-/* ---------- Header and footer ---------- */
+.stripes-note {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin: 0.6rem 0 2.5rem;
+}
+
+
+/* ---------- 4. Header and navigation ---------- */
+
 header.site {
-  max-width: var(--wide);
+  max-width: calc(var(--wide) + 2.5rem);
   margin: 0 auto;
-  padding: 1.1rem 1.25rem;
+  padding: 1.2rem 1.25rem;
+
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: baseline;
   gap: 0.5rem 1.5rem;
 }
-.site-name { font-size: 1.3rem; text-decoration: none; }
-header.site nav { display: flex; gap: 1.5rem; }
-header.site nav a { color: var(--muted); text-decoration: none; padding-bottom: 0.15rem; border-bottom: 2px solid transparent; }
-header.site nav a:hover { color: var(--ink); }
-header.site nav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--sea); }
 
-footer.site {
-  max-width: calc(var(--measure) + 2.5rem);
-  margin: 0 auto;
-  padding: 0 1.25rem 3rem;
+.site-name {
+  font-size: 1.3rem;
+  text-decoration: none;
+}
+
+header.site nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+header.site nav a {
   color: var(--muted);
+  text-decoration: none;
+  padding-bottom: 0.15rem;
+  border-bottom: 2px solid transparent;
   font-size: 0.95rem;
 }
-footer.site p { border-top: 1px solid var(--rule); padding-top: 1.5rem; margin: 0; }
 
-/* ---------- Reading column ---------- */
+header.site nav a:hover {
+  color: var(--ink);
+}
+
+header.site nav a[aria-current="page"] {
+  color: var(--ink);
+  border-bottom-color: var(--sea);
+}
+
+
+/* ---------- 5. Main reading column ---------- */
+
 main {
   max-width: calc(var(--measure) + 2.5rem);
   margin: 0 auto;
-  padding: 0 1.25rem 3rem;
+  padding: 0 1.25rem 4rem;
 }
-main p, main li { max-width: var(--measure); }
-main p { margin: 0 0 1rem; }
+
+main p,
+main li {
+  max-width: var(--measure);
+}
+
+main p {
+  margin: 0 0 1.1rem;
+}
 
 h1 {
-  font-size: clamp(2.2rem, 5.5vw, 3.4rem);
+  font-size: clamp(2.5rem, 6vw, 4rem);
   line-height: 1.08;
-  letter-spacing: -0.01em;
-  margin: 0 0 1rem;
+  letter-spacing: -0.035em;
+  margin: 0 0 1.2rem;
 }
-h2 { font-size: 1.7rem; line-height: 1.2; margin: 3.25rem 0 1rem; }
-h3 { font-size: 1.4rem; line-height: 1.25; margin: 3rem 0 0.6rem; }
-h4 { font-size: 1.15rem; line-height: 1.3; margin: 2rem 0 0.4rem; }
 
-.step { color: var(--sea); margin-right: 0.3em; }   /* the numbered steps of the project's chain */
+h2 {
+  font-size: clamp(1.7rem, 3.5vw, 2.15rem);
+  line-height: 1.2;
+  margin: 4rem 0 1.2rem;
+}
 
-.dek { font-size: 1.3rem; line-height: 1.45; }
-.byline { color: var(--muted); font-size: 0.95rem; }
+h3 {
+  font-size: 1.5rem;
+  line-height: 1.25;
+  margin: 3rem 0 0.8rem;
+}
+
+h4 {
+  font-size: 1.2rem;
+  line-height: 1.3;
+  margin: 2rem 0 0.5rem;
+}
+
+.step {
+  color: var(--sea);
+  margin-right: 0.3em;
+}
+
+.dek {
+  font-size: 1.25rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.byline {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
 .next {
   color: var(--muted);
   font-style: italic;
   border-left: 3px solid var(--rule);
   padding-left: 0.9rem;
+  margin-top: 2rem;
 }
 
-ul { padding-left: 1.2rem; }
-li { margin-bottom: 0.5rem; }
-.notes { font-size: 1rem; }
+ul {
+  padding-left: 1.2rem;
+}
 
-/* ---------- Charts: wider than the text, on a white panel ---------- */
+li {
+  margin-bottom: 0.5rem;
+}
+
+.notes {
+  font-size: 0.95rem;
+}
+
+
+/* ---------- 6. Sections and reading rhythm ---------- */
+
+section {
+  margin-bottom: 4rem;
+  scroll-margin-top: 2rem;
+}
+
+section > h2:first-child {
+  margin-top: 3.5rem;
+}
+
+
+/* ---------- 7. Charts ---------- */
+
 figure.chart {
-  width: min(var(--wide), 100vw - 2.5rem);
-  margin: 1.75rem 0 2.5rem calc((100% - min(var(--wide), 100vw - 2.5rem)) / 2);
+  width: min(var(--wide), calc(100vw - 2.5rem));
+  margin: 2.5rem auto 3.5rem;
 }
+
 .chart-panel {
-    background: #ffffff;
-    border: none;
-    border-radius: 0;
-    padding: 1rem 0;
-    overflow-x: auto;
-    text-align: center;
+  background: var(--chart-bg);
+  border: none;
+  border-radius: 2px;
+  padding: 1.25rem 0.75rem;
+  overflow-x: auto;
+  text-align: center;
 }
-.chart-panel .vega-embed { text-align: left; }
+
+.chart-panel .vega-embed {
+  text-align: left;
+  margin: 0 auto;
+}
+
+.chart-panel svg {
+  max-width: 100%;
+}
+
 figure.chart figcaption {
   max-width: var(--measure);
-  margin: 0.75rem auto 0;
-  font-size: 1rem;
-  line-height: 1.5;
+  margin: 1rem auto 0;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--muted);
 }
-.chart-links { display: inline-flex; gap: 0.9rem; margin-left: 0.4rem; font-size: 0.92rem; }
-.chart-missing { color: #8a2a1f; font-size: 1rem; margin: 0; text-align: left; }
 
-/* The buttons Vega-Lite draws under interactive charts */
+.chart-links {
+  display: inline-flex;
+  gap: 0.9rem;
+  margin-left: 0.4rem;
+  font-size: 0.9rem;
+}
+
+.chart-missing {
+  color: #8a2a1f;
+  font-size: 1rem;
+  margin: 0;
+  text-align: left;
+}
+
+
+/* ---------- 8. Interactive chart controls ---------- */
+
 .vega-bindings {
-  margin-top: 0.9rem;
-  font-family: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
-  font-size: 0.98rem;
+  margin-top: 1rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.92rem;
   color: var(--chart-ink);
 }
-.vega-bind { margin-top: 0.35rem; }
-.vega-bind-name { font-weight: 700; margin-right: 0.4rem; }
-.vega-bind-radio label { margin-right: 0.8rem; cursor: pointer; }
-.vega-bindings input[type="radio"] { accent-color: #1f5f7a; margin: 0 0.3rem 0 0; vertical-align: -0.1em; }
 
-/* ---------- Data table (project page) ---------- */
-.table-scroll { overflow-x: auto; margin: 1rem 0 1.5rem; }
-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; line-height: 1.45; }
-th { text-align: left; font-weight: 700; border-bottom: 2px solid var(--rule); padding: 0.5rem 0.75rem 0.5rem 0; }
-td { border-bottom: 1px solid var(--rule); padding: 0.6rem 0.75rem 0.6rem 0; vertical-align: top; }
+.vega-bind {
+  margin-top: 0.4rem;
+}
 
-/* ---------- Portfolio page ---------- */
-.intro { margin-top: 2.25rem; }
-.contact { display: flex; gap: 1.25rem; }
+.vega-bind-name {
+  font-weight: 700;
+  margin-right: 0.4rem;
+}
+
+.vega-bind-radio label {
+  margin-right: 0.8rem;
+  cursor: pointer;
+}
+
+.vega-bindings input[type="radio"] {
+  accent-color: #1f5f7a;
+  margin: 0 0.3rem 0 0;
+  vertical-align: -0.1em;
+}
+
+
+/* ---------- 9. Data table ---------- */
+
+.table-scroll {
+  overflow-x: auto;
+  margin: 1.5rem 0 2rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+th {
+  text-align: left;
+  font-weight: 700;
+  border-bottom: 2px solid var(--rule);
+  padding: 0.6rem 0.75rem 0.6rem 0;
+}
+
+td {
+  border-bottom: 1px solid var(--rule);
+  padding: 0.7rem 0.75rem 0.7rem 0;
+  vertical-align: top;
+}
+
+
+/* ---------- 10. Portfolio page ---------- */
+
+.intro {
+  margin-top: 2.5rem;
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
 
 .project-link {
   display: block;
   margin: 2.5rem 0 1rem;
   background: var(--surface);
   border: 1px solid var(--rule);
-  border-radius: 3px;
+  border-radius: 2px;
   overflow: hidden;
   color: var(--ink);
   text-decoration: none;
+  transition: border-color 0.2s ease;
 }
-.project-link:hover { border-color: var(--sea); color: var(--ink); }
-.project-label, .project-title, .project-text, .project-cta { display: block; padding: 0 1.4rem; }
-.project-label { padding-top: 1.1rem; color: var(--muted); font-size: 0.95rem; }
-.project-title { font-size: 1.6rem; line-height: 1.2; margin: 0.2rem 0 0.45rem; }
-.project-text { color: var(--ink); }
+
+.project-link:hover {
+  border-color: var(--sea);
+  color: var(--ink);
+}
+
+.project-label,
+.project-title,
+.project-text,
 .project-cta {
-  padding-top: 0.6rem;
-  padding-bottom: 1.2rem;
+  display: block;
+  padding: 0 1.4rem;
+}
+
+.project-label {
+  padding-top: 1.1rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.project-title {
+  font-size: 1.8rem;
+  line-height: 1.2;
+  margin: 0.3rem 0 0.5rem;
+}
+
+.project-text {
+  color: var(--ink);
+}
+
+.project-cta {
+  padding-top: 0.8rem;
+  padding-bottom: 1.4rem;
   color: var(--sea);
   font-weight: 700;
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.15em;
 }
-.project-link:hover .project-cta { text-decoration-thickness: 2px; }
 
-/* The list of tasks under "Coursework" */
+.project-link:hover .project-cta {
+  text-decoration-thickness: 2px;
+}
+
+
+/* ---------- 11. Coursework navigation ---------- */
+
 .jump {
   list-style: none;
   padding: 0;
@@ -228,39 +475,67 @@ td { border-bottom: 1px solid var(--rule); padding: 0.6rem 0.75rem 0.6rem 0; ver
   flex-wrap: wrap;
   gap: 0.4rem 1.4rem;
 }
-.jump li { margin: 0; }
 
-.task { scroll-margin-top: 1rem; }
-.task + .task { border-top: 1px solid var(--rule); margin-top: 1rem; }
-
-/* ---------- Project page: opening image ---------- */
-.hero-image {
-  width: min(var(--wide), 100vw - 2.5rem);
-  margin: 0.5rem 0 2rem calc((100% - min(var(--wide), 100vw - 2.5rem)) / 2);
+.jump li {
+  margin: 0;
 }
+
+.task {
+  scroll-margin-top: 1rem;
+}
+
+.task + .task {
+  border-top: 1px solid var(--rule);
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+}
+
+
+/* ---------- 12. Project hero image ---------- */
+
+.hero-image {
+  width: min(var(--wide), calc(100vw - 2.5rem));
+  margin: 0.75rem auto 3rem;
+}
+
 .hero-image img {
   display: block;
   width: 100%;
-  height: clamp(14rem, 38vw, 24rem);
-  object-fit: cover;              /* crops the image to a wide band */
-  object-position: center 45%;    /* move the crop up or down by changing the second number */
+
+  /* Larger editorial photograph */
+  height: clamp(22rem, 52vw, 38rem);
+
+  object-fit: cover;
+  object-position: center 45%;
+
   background: var(--rule);
-  border-radius: 3px 3px 0 0;
+  border-radius: 2px;
 }
-.stripes-band { height: 1.5rem; }
+
+.stripes-band {
+  height: 1.5rem;
+}
+
 .hero-image figcaption {
   max-width: var(--measure);
-  margin: 0.7rem auto 0;
-  font-size: 0.92rem;
+  margin: 0.8rem auto 0;
+  font-size: 0.85rem;
   line-height: 1.5;
   color: var(--muted);
 }
-.credit { display: block; margin-top: 0.25rem; font-size: 0.85rem; }
 
-/* ---------- Project page: space kept for what is still to come ---------- */
+.credit {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.82rem;
+}
+
+
+/* ---------- 13. Placeholder ---------- */
+
 .placeholder {
-  border: 2px dashed var(--rule);
-  border-radius: 3px;
+  border: 1px dashed var(--rule);
+  border-radius: 2px;
   min-height: 16rem;
   display: flex;
   align-items: center;
@@ -268,19 +543,139 @@ td { border-bottom: 1px solid var(--rule); padding: 0.6rem 0.75rem 0.6rem 0; ver
   color: var(--muted);
   font-style: italic;
 }
-.placeholder-text { min-height: 7rem; max-width: var(--measure); }
-.todo { color: var(--muted); font-style: italic; font-weight: 500; }
 
-/* ---------- 'Correlation, not causation' box and replication notes ---------- */
+.placeholder-text {
+  min-height: 7rem;
+  max-width: var(--measure);
+}
+
+.todo {
+  color: var(--muted);
+  font-style: italic;
+  font-weight: 500;
+}
+
+
+/* ---------- 14. Callouts and replication notes ---------- */
+
 .callout {
   max-width: var(--measure);
-  margin: 1.5rem 0;
-  padding: 0.9rem 1.1rem;
-  border-left: 4px solid #d7263d;
+  margin: 2rem 0;
+  padding: 1rem 1.2rem;
+  border-left: 4px solid #c8102e;
   background: var(--surface);
-  font-size: 1rem;
-  line-height: 1.5;
+  font-size: 0.98rem;
+  line-height: 1.6;
 }
-details.notes { max-width: var(--measure); margin: 0 0 2rem; font-size: 0.95rem; }
-details.notes summary { cursor: pointer; font-weight: 600; color: var(--sea); }
-details.notes ul { margin-top: 0.6rem; }
+
+details.notes {
+  max-width: var(--measure);
+  margin: 0 0 2rem;
+  font-size: 0.92rem;
+}
+
+details.notes summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--sea);
+}
+
+details.notes ul {
+  margin-top: 0.6rem;
+}
+
+
+/* ---------- 15. Footer ---------- */
+
+footer.site {
+  max-width: calc(var(--measure) + 2.5rem);
+  margin: 0 auto;
+  padding: 0 1.25rem 3rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+footer.site p {
+  border-top: 1px solid var(--rule);
+  padding-top: 1.5rem;
+  margin: 0;
+}
+
+
+/* ---------- 16. Mobile ---------- */
+
+@media (max-width: 650px) {
+
+  body {
+    font-size: 1rem;
+  }
+
+  header.site {
+    padding: 1rem;
+    align-items: center;
+  }
+
+  header.site nav {
+    gap: 1rem;
+  }
+
+  main {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  h1 {
+    font-size: 2.45rem;
+  }
+
+  h2 {
+    margin-top: 3rem;
+  }
+
+  .hero-image {
+    width: calc(100vw - 2rem);
+    margin-bottom: 2rem;
+  }
+
+  .hero-image img {
+    height: 22rem;
+  }
+
+  figure.chart {
+    width: calc(100vw - 2rem);
+    margin-top: 2rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .chart-panel {
+    padding: 0.75rem 0.25rem;
+  }
+
+  figure.chart figcaption {
+    font-size: 0.9rem;
+  }
+
+  .stripes-hero {
+    width: calc(100vw - 2rem);
+  }
+
+  .contact {
+    gap: 0.8rem;
+  }
+}
+
+
+/* ---------- 17. Reduced motion ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
+
