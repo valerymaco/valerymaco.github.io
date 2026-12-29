@@ -498,18 +498,14 @@ td {
   margin: 0.75rem auto 3rem;
 }
 
-.hero-image img {
+.hero-image {
   display: block;
-  width: 100%;
-
-  /* Larger editorial photograph */
+  width: min(64rem, calc(100vw - 2rem));
   height: clamp(22rem, 52vw, 38rem);
-
   object-fit: cover;
-  object-position: center 45%;
-
-  background: var(--rule);
-  border-radius: 2px;
+  object-position: center;
+  margin: 0 auto;
+  border-radius: 8px;
 }
 
 .stripes-band {
